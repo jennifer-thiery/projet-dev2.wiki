@@ -1,0 +1,67 @@
+# Cahier des charges
+**Titre du projet - Nom du client**
+
+## Informations générales
+* **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
+* **Historique de version :**
+  * `v1` : 05/10/2026 - Version initiale
+
+## Convention d’identification
+
+| Élément | Format | Exemple |
+| :--- | :--- | :--- |
+| Règle métier | M-xx | M-01 |
+| Donnée | D-xx | D-02 |
+| Fonctionnalité | F-xx | F-03 |
+| Exigence fonctionnelle | EF-xx.y (avec xx, le numéro de la fonctionnalité associée) | EF-03.1 |
+| Exigence non-fonctionnelle | ENF-xx | ENF-04 |
+
+## Contexte
+### Présentation du client
+…
+
+### Présentation du projet
+…
+
+### Objectif du client
+…
+
+## Description générale
+### Vue d’ensemble du produit
+…
+
+### Profils utilisateur
+…
+
+### Périmètre
+…
+
+### Règles métier
+…
+
+### Données
+…
+
+## Exigences
+### Exigences fonctionnelles
+…
+
+### Exigences non-fonctionnelles
+…
+
+## Contraintes
+…
+
+## Enveloppe budgétaire
+…
+
+## Planification et livrables
+…
+
+## Questions ouvertes
+
+| ID | Question | À poser à … | Éléments impactés | Statut |
+| :--- | :--- | :--- | :--- | :--- |
+| Q-01 | | | | Ouverte |
+| Q-02 | | | | Ouverte |
+| Q-03 | | | | Ouverte |
