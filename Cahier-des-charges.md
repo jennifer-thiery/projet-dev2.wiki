@@ -40,8 +40,7 @@
 …
 
 ### Données
-…
-
+* Participant
 ## Exigences
 ### Exigences fonctionnelles
 …
