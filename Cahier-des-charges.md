@@ -41,9 +41,9 @@
 **RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
 ### Données
 * **D-01** : Participant
- * **Volume** : 
- * **Conservation** :
- * **Opérations** : 
+ ** **Volume** : 
+ ** **Conservation** :
+ ** **Opérations** : 
 ## Exigences
 ### Exigences fonctionnelles
 …
