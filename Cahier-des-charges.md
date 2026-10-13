@@ -51,11 +51,11 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
   * _Opérations_ :
 ## Exigences
 ### Exigences fonctionnelles
-Vue d'ensemble
+**Vue d'ensemble**
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants dans le logiciel | Indispensable |
-| F-02 | Répartir les joueurs dans les différentes poules | Indispensable |
+| F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
 | F-03 | Gestion des scores dans chaques poules | indispensable |
 | F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | indispensable |
 
@@ -76,6 +76,6 @@ Vue d'ensemble
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
-| Q-01 | | | | Ouverte |
-| Q-02 | | | | Ouverte |
-| Q-03 | | | | Ouverte |
+| Q-01 |  |  |  | Ouverte |
+| Q-02 |  |  |  | Ouverte |
+| Q-03 |  |  |  | Ouverte |
