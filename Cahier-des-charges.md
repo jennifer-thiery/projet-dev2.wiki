@@ -51,6 +51,9 @@ Vue d'ensemble
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants dans le logiciel | Indispensable |
 | F-02 | Répartir les joueurs dans les différentes poules | Indispensable |
+| F-03 | Gestion des scores dans chaques poules | indispensable |
+| F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | indispensable |
+
 
 ### Exigences non-fonctionnelles
 …
