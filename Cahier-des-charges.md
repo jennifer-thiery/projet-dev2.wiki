@@ -83,6 +83,34 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
+### F-03 : Gestion des scores dans chaque poule
+
+Le logiciel doit permettre d'encoder les scores des matchs et de calculer automatiquement le classement des joueurs dans chaque poule.
+
+**Exigences :**
+
+* **EF-03.1 :** Le logiciel doit permettre d'encoder les scores des matchs.
+    * _Critère d'acceptation_ : Les scores encodés sont enregistrés et le classement se met à jour automatiquement.
+* **EF-03.2 :** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
+* **EF-03.3 :** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
+    * _Critère d'acceptation_ : En cas d'égalité, le logiciel applique correctement les règles de départage.
+
+**Données impliquées :** D-01, D-02, D-03.
+
+### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
+
+Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
+
+**Exigences :**
+
+* **EF-04.1 :** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
+    * _Critère d'acceptation_ : Les deux premiers de chaque poule sont correctement ajoutés dans l'arbre de leur tableau.
+* **EF-04.2 :** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
+* **EF-04.3 :** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
+    * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
+
+**Données impliquées :** D-01, D-02, D-03.
+
 ### F-06 Gérer l'avancement des matches dans le tableau
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
 
