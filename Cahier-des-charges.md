@@ -61,8 +61,9 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants dans le logiciel | Indispensable |
 | F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
-| F-03 | Gestion des scores dans chaques poules | indispensable |
-| F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | indispensable |
+| F-03 | Gestion des scores dans chaques poules | Indispensable |
+| F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
+| F-05 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 
 
 ### Exigences non-fonctionnelles
