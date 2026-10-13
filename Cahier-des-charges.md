@@ -121,7 +121,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 * EF-05.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
 	* _Critère d’acceptation_ : L e fichier suit la structure demandé par la fédération (voir RM-09).
 
-**Données impliqués** : D-01 participant, D-03 Match
+**Données impliquées** : D-01 participant, D-03 Match
 
 ### F-06 Gérer l'avancement des matches dans le tableau
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
@@ -153,7 +153,7 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 * EF-08.2 Le programme filtre les matchs qui sont en cours.
 * EF-08.3 Le programme actualise la lise à chaque fois qu’un match est terminé.
 
-**Données impliqués** : D-01 Participants, D-03 Match
+**Données impliquées** : D-01 Participants, D-03 Match
 
 ### Exigences non-fonctionnelles
 …
