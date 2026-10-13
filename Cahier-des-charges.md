@@ -72,7 +72,9 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
 | F-03 | Gestion des scores dans chaques poules | Indispensable |
 | F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
 | F-05 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
-
+| F-06 | Gérer les scores du tableau | Indispensable |
+| F-07 | Afficher la liste des prochains matches | 
+| F-08 | Enregisterement des scrores de chaques matches |
 
 ### Exigences non-fonctionnelles
 …
