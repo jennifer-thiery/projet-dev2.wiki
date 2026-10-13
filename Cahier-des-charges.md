@@ -45,10 +45,15 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
   * _Conservation_ :
   * _Opérations_ :
 
-* **D-02 Tableau :** 
+* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau
   * _Volume_ : 
   * _Conservation_ :
   * _Opérations_ :
+
+* **D-03 Match :** Un match est défini par les participants
+  * _Volume_ : Bcp
+  * _Conservation_ : Le temps du tournoi.
+  * _Opérations_ : ajout automatique des matchs d'un tournoi.
 ## Exigences
 ### Exigences fonctionnelles
 **Vue d'ensemble**
