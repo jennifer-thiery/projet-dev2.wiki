@@ -41,8 +41,11 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
 **RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
 
 **RM-03** : Le tournoi est séparer en 4 niveau.
+
 **RM-04** : Un joueur peut-etre sur maximum 2 tableau.
+
 **RM-05** : un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais les adultes ne peuvent pas faire l'inverse.
+
 **RM-06** : un participant peut jouer dans son tableau et celui juste au dessus mais jamais celui du dessous.
 ### Données
 * **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
