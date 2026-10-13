@@ -111,6 +111,17 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
+### F-05 : Enregistrement des scores de chaques matchs pour la fédération.
+
+Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
+
+**Exigences :**
+
+* EF-05.1 Les données de chaques match sont enregistré après chaque match.
+* EF-05.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
+	* _Critère d’acceptation_ : L e fichier suit la structure demandé par la fédération (voir RM-09).
+
+**Données impliqués** : D-01 participant, D-03 Match
 
 ### F-06 Gérer l'avancement des matches dans le tableau
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
