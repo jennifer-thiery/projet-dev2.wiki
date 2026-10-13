@@ -1,11 +1,11 @@
-# Cahier des charges - Application de gestion de tournoi de tennis de table (M. Delvaux)
+# Cahier des charges - Logiciel de gestion de tournoi de tennis de table (M. Delvaux)
 
 ## Informations générales
 * **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
 * **Historique de version :**
   * v1 : 05/10/2026 - Version initiale
 
-## Convention d’identification
+### Convention d’identification
 
 | Élément | Format | Exemple |
 | :--- | :--- | :--- |
@@ -15,49 +15,41 @@
 | Exigence fonctionnelle | EF-xx.y (avec xx, le numéro de la fonctionnalité associée) | EF-03.1 |
 | Exigence non-fonctionnelle | ENF-xx | ENF-04 |
 
-## Contexte
+## 1. Contexte
 ### Présentation du client
 Marc Delvaux. Président bénévole du TTC Les Raquettes du Bois, à Ottignies.
 
-### Présentation du projet
+### 1.1. Présentation du projet
 Chaque année, le TTC Les Raquettes du Bois organise l'Open de la Saint-Nicolas. Aujourd'hui, celui-ci est entièrement organisé par M. Delvaux à l'aide d'un classeur Excel. Cette organisation lui demande beaucoup de temps et des erreurs arrivent fréquemment.
 
 M. Delvaux souhaiterait donc disposer d'un logiciel qui lui permette de gérer le tournoi de A à Z. Il pourrait y ajouter les joueurs, générer les poules, imprimer les feuilles de match, encoder les scores et obtenir le classement final.
 
-### Objectif du client
+### 1.2. Objectif du client
 Avoir une solution informatique qui lui permet de noter les données du tournoi qui permet de limité le nombre d'erreur en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capabale de restrancrire tout les matchs dans une liste qui sera prette à entre envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
 
-## Description générale
-### Vue d’ensemble du produit
+## 2. Description générale
+### 2.1. Vue d’ensemble du produit
 …
 
-### Profils utilisateur
-Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet, et 2 membres du commité. M. Delvaux est responsable du tournoi et désire remplacer les excel avec un outils plus fiable. Les membres du commité vont aider pendant le déroulement du tournoi. M. Delvaux désire que l'outils puisse l'aider depuis l'encodage des inscriptions jusque pendant le déroulement du tournoi. Il veux le controle sur tout.
+### 2.2. Profils utilisateur
+Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet, et 2 membres du commité. M. Delvaux est responsable du tournoi et désire remplacer les Excel avec un outils plus fiable. Les membres du commité vont aider pendant le déroulement du tournoi. M. Delvaux désire que l'outils puisse l'aider depuis l'encodage des inscriptions jusque pendant le déroulement du tournoi. Il veux le contrôle sur tout.
 
-### Périmètre
+### 2.3. Périmètre
 …
 
-### Règles métier
-**RM-01** : Les participants doivent etre réparti en fonction de leurs classement fédéral.
+### 2.4. Règles métier
+* **RM-01** Les participants doivent être réparti en fonction de leurs classement fédéral.
+* **RM-02** Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
+* **RM-03** Le tournoi est séparer en 4 niveaux.
+* **RM-04** Un joueur peut être sur maximum 2 tableaux à la fois.
+* **RM-05** un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais les adultes ne peuvent pas faire l'inverse.
+* **RM-06** un participant peut jouer dans son tableau et celui juste au dessus mais jamais celui du dessous.
+* **RM-07** Un resultat n'est Officiel que si le participant possède une licence
+* **RM-08** Un score ne peut pas être modifié une fois entré
+* **RM-09** Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur, et le score set par set
 
-**RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
-
-**RM-03** : Le tournoi est séparer en 4 niveau.
-
-**RM-04** : Un joueur peut-etre sur maximum 2 tableau.
-
-**RM-05** : un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais les adultes ne peuvent pas faire l'inverse.
-
-**RM-06** : un participant peut jouer dans son tableau et celui juste au dessus mais jamais celui du dessous.
-
-**RM-07** : Un resultat n'est Officiel que si le participant possède une licence
-
-**RM-08** : Un score ne peut pas être modifié une fois entré
-
-**RM-09** : Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur, et le score set par set
-
-### Données
-* **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
+### 2.5. Données
+* **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
   * _Conservation_ :
   * _Opérations_ :
@@ -71,8 +63,9 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
   * _Volume_ : Bcp
   * _Conservation_ : Le temps du tournoi.
   * _Opérations_ : ajout automatique des matchs d'un tournoi.
-## Exigences
-### Exigences fonctionnelles
+
+## 3. Exigences
+### 3.1. Exigences fonctionnelles
 **Vue d'ensemble**
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
@@ -141,7 +134,7 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 **Exigence** : 
 * EF-06.1 Un match ne doit contenir 2 joueurs
-* EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre insccrit à un autre match
+* EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre inscrit à un autre match
     * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième
 
 **Donées inpliquées** : D-01 Participant D-02 Match
@@ -168,19 +161,19 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 
 **Données impliquées** : D-01 Participants, D-03 Match
 
-### Exigences non-fonctionnelles
+### 3.2. Exigences non-fonctionnelles
 …
 
-## Contraintes
+## 4. Contraintes
 …
 
-## Enveloppe budgétaire
+## 5. Enveloppe budgétaire
 …
 
-## Planification et livrables
+## 6. Planification et livrables
 …
 
-## Questions ouvertes
+## 7. Questions ouvertes
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
