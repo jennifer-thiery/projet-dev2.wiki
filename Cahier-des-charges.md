@@ -40,7 +40,7 @@ Marc Delvaux. Président bénévole du TTC Les Raquettes du Bois, à Ottignies.
 
 **RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
 ### Données
-* **D-01 Participant :** Un participant est défini par leur nom, prénom, classement fédéral, leurclub
+* **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
   * **Volume : **  
   * **Conservation : ** 
   * **Opérations : **  
