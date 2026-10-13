@@ -71,8 +71,8 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
 | F-03 | Gestion des scores dans chaques poules | Indispensable |
 | F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
-| F-05 | Enregisterement des scrores de chaques matches | Indispensable |
-| F-06 | Gérer les scores du tableau | Indispensable | 
+| F-05 | Enregistrement des scores de chaques matches pour la fédération | Indispensable |
+| F-06 | Gérer l'avancement des matches dans le tableau | Indispensable | 
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
