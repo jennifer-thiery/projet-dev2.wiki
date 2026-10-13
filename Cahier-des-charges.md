@@ -50,6 +50,7 @@ Vue d'ensemble
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants dans le logiciel | Indispensable |
+| F-02 | Répartir les joueurs dans les différentes poules | Indispensable |
 
 ### Exigences non-fonctionnelles
 …
