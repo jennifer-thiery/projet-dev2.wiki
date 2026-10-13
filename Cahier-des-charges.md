@@ -39,6 +39,8 @@ Outil permetant de gérer l'Open de la Saint-Nicolas.
 **RM-01** : Les participants doivent etre réparti en fonction de leurs classement fédéral.
 
 **RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
+
+**RM-03** : Le tournoi est séparer en 4 niveau.
 ### Données
 * **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
