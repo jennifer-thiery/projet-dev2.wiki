@@ -50,7 +50,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 
 **RM-07** : Un resultat n'est Officiel que si le participant possède une licence
 
-**RM-08** : Un score ne peut pas etre modifié une fois entré
+**RM-08** : Un score ne peut pas être modifié une fois entré
 ### Données
 * **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
