@@ -36,10 +36,12 @@
 …
 
 ### Règles métier
-…
-
+RM-01 : Les participants doivent etre 
 ### Données
-* Participant
+* D-01 : Participant
+* * Volume : 
+* * Conservation :
+* * Opérations : 
 ## Exigences
 ### Exigences fonctionnelles
 …
