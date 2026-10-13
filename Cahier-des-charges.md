@@ -23,7 +23,7 @@ Marc Delvaux. Président bénévole du TTC Les Raquettes du Bois, à Ottignies.
 Outil permetant de gérer l'Open de la Saint-Nicolas.
 
 ### Objectif du client
-…
+Avoir une solution informatique qui lui permet de noter les données du tournoi qui permet de limité le nombre d'erreur en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capabale de restrancrire tout les matchs dans une liste qui sera prette à entre envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
 
 ## Description générale
 ### Vue d’ensemble du produit
