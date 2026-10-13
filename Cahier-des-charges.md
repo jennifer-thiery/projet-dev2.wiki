@@ -90,7 +90,8 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
 
 **Exigences :**
-* **EF-01.1 :** Un participant est ajouté dans la liste avec les informations décrites en D-01.
+* **EF-01.1** Un participant est ajouté dans la liste avec les informations décrites en D-01.
+* **EF-01.2** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
 
 ### F-03 : Gestion des scores dans chaque poule
 
