@@ -46,7 +46,10 @@
   * **Opérations : **  
 ## Exigences
 ### Exigences fonctionnelles
-…
+Vue d'ensemble
+| ID | Fonctionnalité | Priorité |
+| :--- | :--- | :--- |
+| F-01 | Ajouter des participants dans le logiciel | Indispensable |
 
 ### Exigences non-fonctionnelles
 …
