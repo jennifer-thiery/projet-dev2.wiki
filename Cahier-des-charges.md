@@ -83,6 +83,24 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
+# F-06 Gérer l'avancement des matches dans le tableau
+Génere automatiquement les futures match d'après les victoires et defaites des participants.
+
+**Exigence** : 
+* EF-06.1 Un match ne doit contenir 2 joueurs
+* EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre insccrit à un autre match
+    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième
+**Donées inpliquées** : D-01 Participant D-02 Match
+
+# F-07 Automatiser la répartition des tables selon leurs disponibilités
+Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
+* EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
+    * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2 
+* EF-07.2 Pour la phase de tournoi, la liste des match prend en compte le le tour sur lequel le match se trouve pour lui donné son importance
+    * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart
+* EF-07.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
+* EF-07.4 
+
 
 ### Exigences non-fonctionnelles
 …
