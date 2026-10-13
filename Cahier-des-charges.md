@@ -95,7 +95,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 * **EF-03.3 :** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
     * _Critère d'acceptation_ : En cas d'égalité, le logiciel applique correctement les règles de départage.
 
-**Données impliquées :** D-01, D-02, D-03.
+**Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
 ### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
 
@@ -109,7 +109,8 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 * **EF-04.3 :** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
     * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
-**Données impliquées :** D-01, D-02, D-03.
+**Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
+
 
 ### F-06 Gérer l'avancement des matches dans le tableau
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
