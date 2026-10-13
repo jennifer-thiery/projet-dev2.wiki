@@ -143,6 +143,18 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
 
 **Donées inpliquées** : D-01 Participant D-02 Match
 
+### F-08 : Afficher la liste des prochains matchs.
+
+Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les matchs en cours ne sont pas affichés dans cette liste.
+
+**Exigences :**
+
+* EF-08.1 Le programme récupère tout les matchs qu’il y aura.
+* EF-08.2 Le programme filtre les matchs qui sont en cours.
+* EF-08.3 Le programme actualise la lise à chaque fois qu’un match est terminé.
+
+**Données impliqués** : D-01 Participants, D-03 Match
+
 ### Exigences non-fonctionnelles
 …
 
