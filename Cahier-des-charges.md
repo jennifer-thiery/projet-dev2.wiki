@@ -91,9 +91,10 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
 
 **Exigences :**
 * **EF-01.1** Un participant est ajouté dans la liste avec les informations décrites en D-01.
-* **EF-01.2** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
-* **EF-01.3** L'utilisateur peut modifier les informations d'un participant existant.
-* **EF-01.4** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé. 
+* **EF-01.2** L'utilisateur peut modifier les informations d'un participant existant.
+* **EF-01.3** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
+* **EF-01.4** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
+* **EF-01.5** L'utilisateur peut consulter la liste de tous les participants.
 
 ### F-03 : Gestion des scores dans chaque poule
 
