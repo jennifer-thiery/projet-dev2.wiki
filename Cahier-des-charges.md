@@ -36,13 +36,14 @@
 …
 
 ### Règles métier
-RM-01 : Les participants doivent etre réparti en fonction de leurs classement fédéral.
-RM-02 : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
+**RM-01** : Les participants doivent etre réparti en fonction de leurs classement fédéral.
+
+**RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
 ### Données
-* D-01 : Participant
-* * Volume : 
-* * Conservation :
-* * Opérations : 
+* **D-01** : Participant
+* * **Volume** : 
+* * **Conservation** :
+* * **Opérations** : 
 ## Exigences
 ### Exigences fonctionnelles
 …
