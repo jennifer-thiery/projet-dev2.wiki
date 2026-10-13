@@ -90,6 +90,7 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 * EF-06.1 Un match ne doit contenir 2 joueurs
 * EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre insccrit à un autre match
     * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième
+
 **Donées inpliquées** : D-01 Participant D-02 Match
 
 ### F-07 Automatiser la répartition des tables selon leurs disponibilités
@@ -99,8 +100,8 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
 * EF-07.2 Pour la phase de tournoi, la liste des match prend en compte le le tour sur lequel le match se trouve pour lui donné son importance
     * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart
 * EF-07.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
-* EF-07.4 
 
+**Donées inpliquées** : D-01 Participant D-02 Match
 
 ### Exigences non-fonctionnelles
 …
