@@ -17,7 +17,7 @@
 
 ## Contexte
 ### Présentation du client
-…
+Marc Delvaux. Président bénévole du TTC Les Raquettes du Bois, à Ottignies.
 
 ### Présentation du projet
 …
@@ -40,7 +40,7 @@
 
 **RM-02** : Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
 ### Données
-* **D-01 : Participant**
+* **D-01 Participant :** Un participant est défini par leur nom, prénom, classement fédéral, leurclub
   * **Volume : **  
   * **Conservation : ** 
   * **Opérations : **  
