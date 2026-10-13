@@ -1,16 +1,15 @@
-# Cahier des charges
-**Titre du projet - Nom du client**
+# Cahier des charges - Application de gestion de tournoi de tennis de table (M. Delvaux)
 
 ## Informations générales
 * **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
 * **Historique de version :**
-  * `v1` : 05/10/2026 - Version initiale
+  * v1 : 05/10/2026 - Version initiale
 
 ## Convention d’identification
 
 | Élément | Format | Exemple |
 | :--- | :--- | :--- |
-| Règle métier | M-xx | M-01 |
+| Règle métier | RM-xx | RM-01 |
 | Donnée | D-xx | D-02 |
 | Fonctionnalité | F-xx | F-03 |
 | Exigence fonctionnelle | EF-xx.y (avec xx, le numéro de la fonctionnalité associée) | EF-03.1 |
