@@ -47,6 +47,10 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 **RM-05** : un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais les adultes ne peuvent pas faire l'inverse.
 
 **RM-06** : un participant peut jouer dans son tableau et celui juste au dessus mais jamais celui du dessous.
+
+**RM-07** : Un resultat n'est Officiel que si le participant possède une licence
+
+**RM-08** : Un score ne peut pas etre modifié une fois entré
 ### Données
 * **D-01 Participant :** Un participant est défini par leur nom, prénom, leur numéro de licence, leur club,classement fédéral, email et numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
