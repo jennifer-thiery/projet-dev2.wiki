@@ -73,7 +73,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 **Vue d'ensemble**
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
-| F-01 | Gérer la liste des participants au tournoi | Indispensable |
+| F-01 | Ajouter des participants manuellement dans le logiciel | Indispensable |
 | F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
 | F-03 | Gestion des scores dans chaques poules | Indispensable |
 | F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
@@ -82,7 +82,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
-### F-01 : Gérer la liste des participants au tournoi
+### F-01 : Ajouter des participants manuellement dans le logiciel
 
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
 
@@ -97,8 +97,8 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
         * L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-01.5** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" est déjà dans la liste.
-        * Le tournoi n'a pas encore commencé: L'utilisateur supprime "Pierre Dupont" qui se désiste. La suppression est accepté (voir RM-10).
-        * Le tournoi a déjà commencé: L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
+        * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se désiste. La suppression est accepté (voir RM-10).
+        * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
 
 
 ### F-03 : Gestion des scores dans chaque poule
@@ -115,6 +115,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
+
 ### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
@@ -128,6 +129,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
     * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
+
 
 ### F-05 : Enregistrement des scores de chaques matchs pour la fédération.
 
@@ -149,7 +151,8 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 * EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre inscrit à un autre match
     * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième
 
-**Donées inpliquées** : D-01 Participant D-02 Match
+**Données inpliquées** : D-01 Participant D-02 Match
+
 
 ### F-07 Automatiser la répartition des tables selon leurs disponibilités
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
@@ -160,6 +163,7 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
 * EF-07.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
 
 **Donées inpliquées** : D-01 Participant D-02 Match
+
 
 ### F-08 : Afficher la liste des prochains matchs.
 
