@@ -206,6 +206,6 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
-| Q-01 |  |  |  | Ouverte |
+| Q-01 | Comment comptez-vous définir si un participant est jeune ou non? Demandez vous l'age ou simplement si il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
 | Q-02 |  |  |  | Ouverte |
 | Q-03 |  |  |  | Ouverte |
