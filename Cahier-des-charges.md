@@ -47,7 +47,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 * **RM-07** Un résultat n'est Officiel que si le participant possède une licence
 * **RM-08** Un score ne peut pas être modifié une fois entré.
 * **RM-09** Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur et le score set par set.
-* **RM-10** Un participant qui se désiste avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
+* **RM-10** Un participant qui se retire avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
 * **RM-11** Un participant attendu à une table mais ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
     * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
@@ -89,7 +89,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
 
 **Exigences :**
-* **EF-01.1** Un participant est ajouté dans la liste avec les informations décrites en D-01.
+* **EF-01.1** Un participant est ajouté dans la liste avec ses informations (voir D-01).
 * **EF-01.2** L'utilisateur peut consulter la liste de tous les participants.
 * **EF-01.3** L'utilisateur peut modifier les informations d'un participant existant.
     * _Critères d'acceptation_ : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
@@ -99,15 +99,22 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
         * L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-01.5** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" est déjà dans la liste.
-        * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se désiste. La suppression est accepté (voir RM-10).
+        * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se retire. La suppression est accepté (voir RM-10).
         * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
 
 ***
 
 #### F-02 : Répartir les joueurs dans les différentes poules selon leurs niveaux
 
+L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
+
 **Exigences :**
-* **EF-01.1** ...
+* **EF-02.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-03 et RM-12).
+    * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel généra 2 poules de 4 joueurs
+* **EF-02.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-01).
+* **EF-02.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut regénérer une nouvelle composition des poules (voir RM-10).
+    * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition ou les nouvelles poules ne contiennent plus "Pierre Dupont"
+* **EF-02.3** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
 ***
 
