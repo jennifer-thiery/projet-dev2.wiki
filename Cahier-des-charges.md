@@ -51,6 +51,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 * **RM-11** Un participant attendu à une table mais ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
     * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
+**RM-12** Chaque poule compte 3 ou 4 joueurs.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
