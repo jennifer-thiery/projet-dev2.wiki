@@ -125,7 +125,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 
 * EF-05.1 Les données de chaques match sont enregistré après chaque match.
 * EF-05.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
-	* _Critère d’acceptation_ : L e fichier suit la structure demandé par la fédération (voir RM-09).
+	* _Critère d’acceptation_ : Le fichier suit la structure demandé par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
 
