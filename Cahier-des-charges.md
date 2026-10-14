@@ -73,7 +73,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 **Vue d'ensemble**
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
-| F-01 | Ajouter des participants dans le logiciel | Indispensable |
+| F-01 | Gérer la liste des participants au tournoi | Indispensable |
 | F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
 | F-03 | Gestion des scores dans chaques poules | Indispensable |
 | F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
@@ -82,7 +82,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
-### F-01 : Ajouter des participants dans le logiciel
+### F-01 : Gérer la liste des participants au tournoi
 
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
 
@@ -91,11 +91,14 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
 * **EF-01.2** L'utilisateur peut consulter la liste de tous les participants.
 * **EF-01.3** L'utilisateur peut modifier les informations d'un participant existant.
     * _Critères d'acceptation_ : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
-* **EF-01.4** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
-    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence 12345678 est déjà dans la liste.
+* **EF-01.4** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste.
         * L'ajout d'un nouveau participant avec la licence "12345678" est refusé.
-        * L'utilisateur modifie la licence de "..." en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
+        * L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-01.5** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
+    * _Critères d'acceptation_ : Le participant "Pierre Dupont" est déjà dans la liste.
+        * Le tournoi n'a pas encore commencé: L'utilisateur supprime "Pierre Dupont" qui se désiste. La suppression est accepté (voir RM-10).
+        * Le tournoi a déjà commencé: L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
 
 
 ### F-03 : Gestion des scores dans chaque poule
