@@ -38,15 +38,19 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 …
 
 ### 2.4. Règles métier
-* **RM-01** Les participants doivent être réparti en fonction de leurs classement fédéral.
-* **RM-02** Il est préferable de ne pas avoir deux joueurs d'un meme club dans une meme poule.
+* **RM-01** Les participants doivent être réparti en fonction de leur classement fédéral.
+* **RM-02** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
 * **RM-03** Le tournoi est séparer en 4 niveaux.
 * **RM-04** Un joueur peut être sur maximum 2 tableaux à la fois.
-* **RM-05** un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais les adultes ne peuvent pas faire l'inverse.
-* **RM-06** un participant peut jouer dans son tableau et celui juste au dessus mais jamais celui du dessous.
-* **RM-07** Un resultat n'est Officiel que si le participant possède une licence
-* **RM-08** Un score ne peut pas être modifié une fois entré
-* **RM-09** Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur, et le score set par set
+* **RM-05** Un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais un adulte ne peut pas jouer dans le tableau des jeunes.
+* **RM-06** Un participant peut jouer dans le tableau qui correspond à son classement et le classement juste au-dessus, mais jamais celui en-dessous.
+* **RM-07** Un résultat n'est Officiel que si le participant possède une licence
+* **RM-08** Un score ne peut pas être modifié une fois entré.
+* **RM-09** Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur et le score set par set.
+* **RM-10** Un participant qui se désiste avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
+* **RM-11** Un participant attendu à une table mais ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
+    * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
+    * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
@@ -84,10 +88,15 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
 
 **Exigences :**
 * **EF-01.1** Un participant est ajouté dans la liste avec les informations décrites en D-01.
-* **EF-01.2** L'utilisateur peut modifier les informations d'un participant existant.
-* **EF-01.3** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
-* **EF-01.4** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
-* **EF-01.5** L'utilisateur peut consulter la liste de tous les participants.
+* **EF-01.2** L'utilisateur peut consulter la liste de tous les participants.
+* **EF-01.3** L'utilisateur peut modifier les informations d'un participant existant.
+    * _Critères d'acceptation_ : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
+* **EF-01.4** L'ajoute ou la modification d'un participant est refusé si son numéro de licence figure déjà dans la liste.
+    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence 12345678 est déjà dans la liste.
+        * L'ajout d'un nouveau participant avec la licence "12345678" est refusé.
+        * L'utilisateur modifie la licence de "..." en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
+* **EF-01.5** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
+
 
 ### F-03 : Gestion des scores dans chaque poule
 
