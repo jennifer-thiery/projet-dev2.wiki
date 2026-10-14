@@ -82,6 +82,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-06 | Gérer l'avancement des matches dans le tableau | Indispensable | 
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
+| F-09 | Supprimé un participant | Indispensable |
 
 ***
 
