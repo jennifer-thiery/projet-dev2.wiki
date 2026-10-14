@@ -70,7 +70,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 
 ## 3. Exigences
 ### 3.1. Exigences fonctionnelles
-**Vue d'ensemble**
+#### Vue d'ensemble
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants manuellement dans le logiciel | Indispensable |
@@ -82,7 +82,9 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-08 | Afficher la liste des prochains matches | Optionnel |
 
-### F-01 : Ajouter des participants manuellement dans le logiciel
+***
+
+#### F-01 : Ajouter des participants manuellement dans le logiciel
 
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
 
@@ -100,50 +102,59 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
         * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se désiste. La suppression est accepté (voir RM-10).
         * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
 
+***
 
-### F-03 : Gestion des scores dans chaque poule
+#### F-02 : Répartir les joueurs dans les différentes poules selon leurs niveaux
+
+**Exigences :**
+* **EF-01.1** ...
+
+***
+
+#### F-03 : Gestion des scores dans chaque poule
 
 Le logiciel doit permettre d'encoder les scores des matchs et de calculer automatiquement le classement des joueurs dans chaque poule.
 
 **Exigences :**
-
-* **EF-03.1 :** Le logiciel doit permettre d'encoder les scores des matchs.
+* **EF-03.1** Le logiciel doit permettre d'encoder les scores des matchs.
     * _Critère d'acceptation_ : Les scores encodés sont enregistrés et le classement se met à jour automatiquement.
-* **EF-03.2 :** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
-* **EF-03.3 :** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
+* **EF-03.2** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
+* **EF-03.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
     * _Critère d'acceptation_ : En cas d'égalité, le logiciel applique correctement les règles de départage.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
+***
 
-### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
+#### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
 **Exigences :**
-
-* **EF-04.1 :** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
+* **EF-04.1** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
     * _Critère d'acceptation_ : Les deux premiers de chaque poule sont correctement ajoutés dans l'arbre de leur tableau.
-* **EF-04.2 :** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
-* **EF-04.3 :** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
+* **EF-04.2** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
+* **EF-04.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
     * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
+***
 
-### F-05 : Enregistrement des scores de chaques matchs pour la fédération.
+#### F-05 : Enregistrement des scores de chaques matchs pour la fédération.
 
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
 **Exigences :**
-
 * EF-05.1 Les données de chaques match sont enregistré après chaque match.
 * EF-05.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
 	* _Critère d’acceptation_ : Le fichier suit la structure demandé par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
 
-### F-06 Gérer l'avancement des matches dans le tableau
+***
+
+#### F-06 Gérer l'avancement des matches dans le tableau
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
 
 **Exigence** : 
@@ -153,8 +164,9 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 **Données inpliquées** : D-01 Participant D-02 Match
 
+***
 
-### F-07 Automatiser la répartition des tables selon leurs disponibilités
+#### F-07 Automatiser la répartition des tables selon leurs disponibilités
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
 * EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
     * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2 
@@ -164,8 +176,9 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
 
 **Donées inpliquées** : D-01 Participant D-02 Match
 
+***
 
-### F-08 : Afficher la liste des prochains matchs.
+#### F-08 : Afficher la liste des prochains matchs.
 
 Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les matchs en cours ne sont pas affichés dans cette liste.
 
