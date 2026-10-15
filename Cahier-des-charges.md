@@ -56,17 +56,17 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
-  * _Conservation_ :
-  * _Opérations_ :
+  * _Conservation_ : Q-02
+  * _Opérations_ : Ajouter un participant, modier ses informations, supprimer un participant avant le tournois ou (peut-etre après ? Q-02)
 
-* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau
-  * _Volume_ : 
-  * _Conservation_ :
-  * _Opérations_ :
+* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03)
+  * _Volume_ : maximun 4 
+  * _Conservation_ : Q-02
+  * _Opérations_ : Crétion des tableau avant le tournoi
 
 * **D-03 Match :** Un match est défini par les participants
-  * _Volume_ : Bcp
-  * _Conservation_ : Le temps du tournoi.
+  * _Volume_ : Dépend du nombres d'inscrit
+  * _Conservation_ : Q-02
   * _Opérations_ : ajout automatique des matchs d'un tournoi.
 
 ## 3. Exigences
@@ -209,7 +209,7 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 **Données impliquées** : D-01 Participants, D-03 Match
 
 ### 3.2. Exigences non-fonctionnelles
-…
+* **ENF-01** Les données Doivent les meme entre les différents utilisateur.
 
 ## 4. Contraintes
 …
@@ -225,5 +225,5 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
 | Q-01 | Comment comptez-vous définir si un participant est jeune ou non? Demandez vous l'age ou simplement si il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
-| Q-02 |  |  |  | Ouverte |
+| Q-02 | Que doit-on faire des donnée après le tournois |  |  | Ouverte |
 | Q-03 |  |  |  | Ouverte |
