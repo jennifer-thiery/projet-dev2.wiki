@@ -41,7 +41,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 * **RM-01** Les participants doivent être réparti en fonction de leur classement fédéral.
 * **RM-02** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
 * **RM-03** Le tournoi est séparer en 4 niveaux : 
-    * Les jeunes (moins de 15)
+    * Les jeunes (moins de 15 ans)
     * Débutant (NC à E0)
     * Intermédiaires (D6 à D0)
     * Confirmés (C6 et au-dessus)
