@@ -51,7 +51,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 * **RM-11** Un participant attendu à une table mais ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
     * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
-**RM-12** Chaque poule compte 3 ou 4 joueurs.
+* **RM-12** Chaque poule compte 3 ou 4 joueurs.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
@@ -75,38 +75,46 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants manuellement dans le logiciel | Indispensable |
-| F-02 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
-| F-03 | Gestion des scores dans chaques poules | Indispensable |
-| F-04 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
-| F-05 | Enregistrement des scores de chaques matches pour la fédération | Indispensable |
-| F-06 | Gérer l'avancement des matches dans le tableau | Indispensable | 
-| F-07 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
-| F-08 | Afficher la liste des prochains matches | Optionnel |
-| F-09 | Supprimé un participant | Indispensable |
+| F-02 | Gérer la liste des participants | Indispensable |
+| F-03 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
+| F-04 | Gestion des scores dans chaques poules | Indispensable |
+| F-05 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
+| F-06 | Enregistrement des scores de chaques matches pour la fédération | Indispensable |
+| F-07 | Gérer l'avancement des matches dans le tableau | Indispensable | 
+| F-08 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
+| F-09 | Afficher la liste des prochains matches | Optionnel |
 
 ***
 
-#### F-01 : Ajouter des participants manuellement dans le logiciel
+#### F-01 : Ajouter des participants manuellement dans le logiciel - _Jennifer Thiery_
 
-L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste, ainsi que modifier ou supprimer des participants.
+L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste avec tous les participants inscrits.
 
 **Exigences :**
 * **EF-01.1** Un participant est ajouté dans la liste avec ses informations (voir D-01).
 * **EF-01.2** L'utilisateur peut consulter la liste de tous les participants.
-* **EF-01.3** L'utilisateur peut modifier les informations d'un participant existant.
+* **EF-01.3** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'ajout d'un nouveau participant avec la licence "12345678" est refusé.
+
+***
+
+#### F-02 : Gérer la liste des participants - _Jennifer Thiery_
+
+Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou supprimer des participants.
+
+**Exigences :**
+* **EF-02.1** L'utilisateur peut modifier les informations d'un participant existant.
     * _Critères d'acceptation_ : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
-* **EF-01.4** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
-    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste.
-        * L'ajout d'un nouveau participant avec la licence "12345678" est refusé.
-        * L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
-* **EF-01.5** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
+* **EF-02.2** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+    * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
+* **EF-02.3** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" est déjà dans la liste.
         * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se retire. La suppression est accepté (voir RM-10).
         * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-11).
 
 ***
 
-#### F-02 : Répartir les joueurs dans les différentes poules selon leurs niveaux
+#### F-03 : Répartir les joueurs dans les différentes poules selon leurs niveaux - _Jennifer Thiery_
 
 L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
@@ -120,7 +128,7 @@ L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plus
 
 ***
 
-#### F-03 : Gestion des scores dans chaque poule
+#### F-04 : Gestion des scores dans chaque poule
 
 Le logiciel doit permettre d'encoder les scores des matchs et de calculer automatiquement le classement des joueurs dans chaque poule.
 
@@ -135,7 +143,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 
 ***
 
-#### F-04 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
+#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
@@ -150,7 +158,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 
 ***
 
-#### F-05 : Enregistrement des scores de chaques matchs pour la fédération.
+#### F-06 : Enregistrement des scores de chaques matchs pour la fédération.
 
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
@@ -163,7 +171,8 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 
 ***
 
-#### F-06 Gérer l'avancement des matches dans le tableau
+#### F-07 Gérer l'avancement des matches dans le tableau
+
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
 
 **Exigence** : 
@@ -175,7 +184,7 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 ***
 
-#### F-07 Automatiser la répartition des tables selon leurs disponibilités
+#### F-08 Automatiser la répartition des tables selon leurs disponibilités
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
 * EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
     * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2 
@@ -183,11 +192,11 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
     * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart
 * EF-07.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
 
-**Donées inpliquées** : D-01 Participant D-02 Match
+**Données impliquées** : D-01 Participant D-02 Match
 
 ***
 
-#### F-08 : Afficher la liste des prochains matchs.
+#### F-09 : Afficher la liste des prochains matchs.
 
 Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les matchs en cours ne sont pas affichés dans cette liste.
 
