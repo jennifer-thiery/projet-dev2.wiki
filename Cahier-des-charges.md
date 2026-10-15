@@ -175,7 +175,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 
 ***
 
-#### F-07 Gérer l'avancement des matches dans le tableau -Antoine Urger
+#### F-07 Gérer l'avancement des matches dans le tableau - _Antoine URGER_
 
 Génere automatiquement les futures match d'après les victoires et defaites des participants.
 
@@ -188,7 +188,7 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 ***
 
-#### F-08 Automatiser la répartition des tables selon leurs disponibilités - Antoine Urger
+#### F-08 Automatiser la répartition des tables selon leurs disponibilités - _Antoine URGER_
 
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
 * EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
