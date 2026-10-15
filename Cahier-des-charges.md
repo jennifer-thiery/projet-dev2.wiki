@@ -162,7 +162,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 
 ***
 
-#### F-06 : Enregistrement des scores de chaques matchs pour la fédération - _Charles LECLERCQ_.
+#### F-06 : Enregistrement des scores de chaques matchs pour la fédération - _Charles LECLERCQ_
 
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
