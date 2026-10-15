@@ -40,7 +40,11 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 ### 2.4. Règles métier
 * **RM-01** Les participants doivent être réparti en fonction de leur classement fédéral.
 * **RM-02** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
-* **RM-03** Le tournoi est séparer en 4 niveaux.
+* **RM-03** Le tournoi est séparer en 4 niveaux : 
+    * Les jeunes (moins de 15)
+    * Débutant (NC à E0)
+    * Intermédiaires (D6 à D0)
+    * Confirmés (C6 et au-dessus)
 * **RM-04** Un joueur peut être sur maximum 2 tableaux à la fois.
 * **RM-05** Un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais un adulte ne peut pas jouer dans le tableau des jeunes.
 * **RM-06** Un participant peut jouer dans le tableau qui correspond à son classement et le classement juste au-dessus, mais jamais celui en-dessous.
@@ -86,7 +90,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
 
 ***
 
-#### F-01 : Ajouter des participants manuellement dans le logiciel - _Jennifer Thiery_
+#### F-01 : Ajouter des participants manuellement dans le logiciel - _Jennifer THIERY_
 
 L'utilisateur ajoute un participant à la liste des participants en renseignant ses informations (voir D-01). Il peut ensuite consulter la liste avec tous les participants inscrits.
 
@@ -114,7 +118,7 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 
 ***
 
-#### F-03 : Répartir les joueurs dans les différentes poules selon leurs niveaux - _Jennifer Thiery_
+#### F-03 : Répartir les joueurs dans les différentes poules selon leurs niveaux - _Jennifer THIERY_
 
 L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
@@ -143,7 +147,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 
 ***
 
-#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi
+#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi - _Charles LECLERCQ_
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
@@ -184,7 +188,8 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 ***
 
-#### F-08 Automatiser la répartition des tables selon leurs disponibilités
+#### F-08 Automatiser la répartition des tables selon leurs disponibilités - _Charles LECLERCQ_
+
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
 * EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
     * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2 
