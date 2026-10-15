@@ -102,7 +102,7 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
 
 ***
 
-#### F-02 : Gérer la liste des participants - _Jennifer Thiery_
+#### F-02 : Gérer la liste des participants - _Jennifer THIERY_
 
 Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou supprimer des participants.
 
@@ -147,7 +147,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 
 ***
 
-#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi - _Charles LECLERCQ_
+#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi 
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
@@ -162,7 +162,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 
 ***
 
-#### F-06 : Enregistrement des scores de chaques matchs pour la fédération.
+#### F-06 : Enregistrement des scores de chaques matchs pour la fédération - _Charles LECLERCQ_.
 
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
@@ -188,7 +188,7 @@ Génere automatiquement les futures match d'après les victoires et defaites des
 
 ***
 
-#### F-08 Automatiser la répartition des tables selon leurs disponibilités - _Charles LECLERCQ_
+#### F-08 Automatiser la répartition des tables selon leurs disponibilités 
 
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
 * EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
@@ -201,7 +201,7 @@ Repartir le prochain match à jouer sur une table en fonction d'une liste de tou
 
 ***
 
-#### F-09 : Afficher la liste des prochains matchs.
+#### F-09 : Afficher la liste des prochains matchs. - _Charles LECLERCQ_
 
 Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les matchs en cours ne sont pas affichés dans cette liste.
 
