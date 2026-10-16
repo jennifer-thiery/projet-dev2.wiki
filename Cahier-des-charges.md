@@ -132,7 +132,7 @@ L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plus
 
 ***
 
-#### F-04 : Gestion des scores dans chaque poule
+#### F-04 : Gestion des scores dans chaque poule - _Nathan GOSIAU_
 
 Le logiciel doit permettre d'encoder les scores des matchs et de calculer automatiquement le classement des joueurs dans chaque poule.
 
@@ -147,7 +147,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 
 ***
 
-#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi 
+#### F-05 : Ajout des gagnants de chaque poule dans l'arbre du tournoi - _Nathan GOSIAU_
 
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
