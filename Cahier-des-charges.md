@@ -73,6 +73,11 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
   * _Conservation_ : Q-02
   * _Opérations_ : ajout automatique des matchs d'un tournoi. ajout d'un résultat après le match
 
+* **D-04 Table :** Une table peut etre soit libre soit occupé pa
+  * _Volume_ : 12 tables
+  * _Conservation_ : Toujours
+  * _Opérations_ : Mettre à jour le match en cours sur la table
+
 ## 3. Exigences
 ### 3.1. Exigences fonctionnelles
 #### Vue d'ensemble
