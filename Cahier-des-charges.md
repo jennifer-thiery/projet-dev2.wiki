@@ -68,10 +68,10 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
   * _Conservation_ : Q-02
   * _Opérations_ : Crétion des tableau avant le tournoi
 
-* **D-03 Match :** Un match est défini par les participants
+* **D-03 Match :** Un match est défini par les participants au  match ainsi que son résultat (F-NEW ajout resultat match)
   * _Volume_ : Dépend du nombres d'inscrit
   * _Conservation_ : Q-02
-  * _Opérations_ : ajout automatique des matchs d'un tournoi.
+  * _Opérations_ : ajout automatique des matchs d'un tournoi. ajout d'un résultat après le match
 
 ## 3. Exigences
 ### 3.1. Exigences fonctionnelles
