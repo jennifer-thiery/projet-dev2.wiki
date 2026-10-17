@@ -63,7 +63,7 @@ Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet,
   * _Conservation_ : Q-02
   * _Opérations_ : Ajouter un participant, modier ses informations, supprimer un participant avant le tournois ou (peut-etre après ? Q-02)
 
-* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03)
+* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03) Il regroupe des poule de 3 à 4 joueur (RM-12)
   * _Volume_ : maximun 4 
   * _Conservation_ : Q-02
   * _Opérations_ : Crétion des tableau avant le tournoi
@@ -128,12 +128,12 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
 **Exigences :**
-* **EF-02.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-03 et RM-12).
+* **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-03 et RM-12).
     * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel généra 2 poules de 4 joueurs
-* **EF-02.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-01).
-* **EF-02.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut regénérer une nouvelle composition des poules (voir RM-10).
+* **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-01).
+* **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut regénérer une nouvelle composition des poules (voir RM-10).
     * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition ou les nouvelles poules ne contiennent plus "Pierre Dupont"
-* **EF-02.3** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
+* **EF-03.3** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
 ***
 
@@ -142,10 +142,10 @@ L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plus
 Le logiciel doit permettre d'encoder les scores des matchs et de calculer automatiquement le classement des joueurs dans chaque poule.
 
 **Exigences :**
-* **EF-03.1** Le logiciel doit permettre d'encoder les scores des matchs.
+* **EF-04.1** Le logiciel doit permettre d'encoder les scores des matchs.
     * _Critère d'acceptation_ : Les scores encodés sont enregistrés et le classement se met à jour automatiquement.
-* **EF-03.2** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
-* **EF-03.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
+* **EF-04.2** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
+* **EF-04.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
     * _Critère d'acceptation_ : En cas d'égalité, le logiciel applique correctement les règles de départage.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
@@ -157,10 +157,10 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les placer automatiquement dans un arbre à élimination directe.
 
 **Exigences :**
-* **EF-04.1** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
+* **EF-05.1** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
     * _Critère d'acceptation_ : Les deux premiers de chaque poule sont correctement ajoutés dans l'arbre de leur tableau.
-* **EF-04.2** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
-* **EF-04.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
+* **EF-05.2** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
+* **EF-05.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
     * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
@@ -172,8 +172,8 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
 **Exigences :**
-* EF-05.1 Les données de chaques match sont enregistré après chaque match.
-* EF-05.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
+* EF-06.1 Les données de chaques match sont enregistré après chaque match.
+* EF-06.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
 	* _Critère d’acceptation_ : Le fichier suit la structure demandé par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
@@ -182,27 +182,29 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 
 #### F-07 Gérer l'avancement des matches dans le tableau - _Antoine URGER_
 
-Génere automatiquement les futures match d'après les victoires et defaites des participants.
+Génere automatiquement les futures matches.
 
 **Exigence** : 
-* EF-06.1 Un match ne doit contenir 2 joueurs
-* EF-06.2 Les joueurs doivent avoir finir leurs match précedent pour pouvoir etre inscrit à un autre match
-    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième
+* EF-07.1 Pour les matches de poules sont générer juste avant le premier match.
+* EF-07.2 Les matches de poules sont des matches entre chaqun des joueurs d'une meme poule.
+* EF-07.3 Pendant la phase de tournoi, les joueurs doivent avoir finir leurs match précedent pour pouvoir etre inscrit à un autre match.
+    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième.
+* EF-07-4 Pendant la phase de tournoi, le joueur peut avancer dans le tournoi si il a gagner son précédent match.
 
-**Données inpliquées** : D-01 Participant D-02 Match
+**Données inpliquées** : D-01 Participant D-03 Match
 
 ***
 
 #### F-08 Automatiser la répartition des tables selon leurs disponibilités - _Antoine URGER_
 
 Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
-* EF-07.1 Pour la phase de poule, la liste des match doit suivre l'ordre il faut privilégier les jour avec moins de match déjà jouer
-    * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2 
-* EF-07.2 Pour la phase de tournoi, la liste des match prend en compte le le tour sur lequel le match se trouve pour lui donné son importance
-    * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart
-* EF-07.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
+* EF-08.1 Pour la phase de poule, la liste des match doit privilégier les joueurs avec moins de match déjà jouer.
+    * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2.
+* EF-08.2 Pour la phase de tournoi, la liste des match prend en compte le tour sur lequel le match se trouve pour lui donné son importance.
+    * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart.
+* EF-08.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
 
-**Données impliquées** : D-01 Participant D-02 Match
+**Données impliquées** : D-01 Participant D-03 Match D-04 Table
 
 ***
 
