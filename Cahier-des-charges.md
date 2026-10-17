@@ -25,7 +25,7 @@ Chaque année, le TTC Les Raquettes du Bois organise l'Open de la Saint-Nicolas.
 M. Delvaux souhaiterait donc disposer d'un logiciel qui lui permette de gérer le tournoi de A à Z. Il pourrait y ajouter les joueurs, générer les poules, imprimer les feuilles de match, encoder les scores et obtenir le classement final.
 
 ### 1.2. Objectif du client
-Avoir une solution informatique qui lui permette de noter les données du tournoi et qui permet de limiter le nombre d'erreurs en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capable de retranscrire tout les matchs dans une liste qui sera prête à être envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
+Avoir une solution informatique qui lui permette de noter les données du tournoi et qui permet de limiter le nombre d'erreurs en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capable de retranscrire tout les matchs dans une liste qui sera prête à être envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème lié à la retranscription.
 
 ## 2. Description générale
 ### 2.1. Vue d’ensemble du produit
