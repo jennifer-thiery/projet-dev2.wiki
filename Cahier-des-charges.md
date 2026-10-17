@@ -180,7 +180,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 
 **Exigences :**
 * EF-06.1 Les données de chaque match sont enregistrées après chaque match.
-* EF-06.2 Chaque match est introduit automatiquement dans un fichier pour la fédération.
+* EF-06.2 Tout les matchs, après le tournoi, sont introduits automatiquement dans un fichier pour la fédération.
 	* _Critère d’acceptation_ : Le fichier suit la structure demandée par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
