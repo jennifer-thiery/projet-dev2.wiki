@@ -29,6 +29,7 @@ Avoir une solution informatique qui lui permet de noter les données du tournoi 
 
 ## 2. Description générale
 ### 2.1. Vue d’ensemble du produit
+Ce logiciel a pour but d’informatiser la gestion du tournoi de tennis de table afin de gagner du temps et de limiter les erreurs. Il centralise les informations et gère automatiquement les poules, l’arbre et l’enchaînement des matchs pendant le tournoi. Il permet également d’exporter les résultats pour la fédération.
 …
 
 ### 2.2. Profils utilisateur
