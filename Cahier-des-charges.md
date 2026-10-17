@@ -224,7 +224,7 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 * **ENF-01** Les données Doivent les meme entre les différents utilisateur.
 
 ## 4. Contraintes
-…
+Le logiciel doit être simple d'utilisation, car elle sera utilisée par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
 
 ## 5. Enveloppe budgétaire
 …
