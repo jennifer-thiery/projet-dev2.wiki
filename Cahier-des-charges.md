@@ -30,13 +30,19 @@ Avoir une solution informatique qui lui permet de noter les données du tournoi 
 ## 2. Description générale
 ### 2.1. Vue d’ensemble du produit
 Ce logiciel a pour but d’informatiser la gestion du tournoi de tennis de table afin de gagner du temps et de limiter les erreurs. Il centralise les informations et gère automatiquement les poules, l’arbre et l’enchaînement des matchs pendant le tournoi. Il permet également d’exporter les résultats pour la fédération.
-…
 
 ### 2.2. Profils utilisateur
 Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet, et 2 membres du commité. M. Delvaux est responsable du tournoi et désire remplacer les Excel avec un outils plus fiable. Les membres du commité vont aider pendant le déroulement du tournoi. M. Delvaux désire que l'outils puisse l'aider depuis l'encodage des inscriptions jusque pendant le déroulement du tournoi. Il veux le contrôle sur tout.
 
 ### 2.3. Périmètre
-…
+Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscriptions jusqu’aux résultats finaux. Il comprend :
+- La gestion des participants et de leurs inscriptions aux tableaux.
+- La génération des poules et de l’arbre du tournoi.
+- L’organisation des matchs et leur affectation aux tables.
+- L’impression des feuilles de match.
+- L’encodage des scores et le calcul des classements.
+- L’export des résultats pour la fédération.
+
 
 ### 2.4. Règles métier
 * **RM-01** Les participants doivent être réparti en fonction de leur classement fédéral.
