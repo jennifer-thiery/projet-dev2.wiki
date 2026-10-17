@@ -25,7 +25,7 @@ Chaque année, le TTC Les Raquettes du Bois organise l'Open de la Saint-Nicolas.
 M. Delvaux souhaiterait donc disposer d'un logiciel qui lui permette de gérer le tournoi de A à Z. Il pourrait y ajouter les joueurs, générer les poules, imprimer les feuilles de match, encoder les scores et obtenir le classement final.
 
 ### 1.2. Objectif du client
-Avoir une solution informatique qui lui permette de noter les données du tournoi et qui permet de limiter le nombre d'erreurs en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capable de retranscrire tout les matchs dans une liste qui sera prête à être envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème lié à la retranscription.
+Avoir une solution informatique qui lui permette de noter les données du tournoi et qui permette de limiter le nombre d'erreurs en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capable de retranscrire tout les matchs dans une liste qui sera prête à être envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
 
 ## 2. Description générale
 ### 2.1. Vue d’ensemble du produit
@@ -60,7 +60,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 * **RM-09** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
 * **RM-10** Un participant qui se retire avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
 * **RM-11** Un participant attendu à une table qui ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
-    * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
+    * s'il a joué moins de la moitié de ses matchs de poule, toutes ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
 * **RM-12** Chaque poule compte 3 ou 4 joueurs.
 
@@ -70,7 +70,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
   * _Conservation_ : Q-02
   * _Opérations_ : Ajouter un participant, modifier ses informations, supprimer un participant avant le tournoi ou (peut-être après ? Q-02)
 
-* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03). Il regroupe des poules de 3 à 4 joueurs (RM-12)
+* **D-02 Tableau :** Un tableau est un regroupement de matchs dans un certain niveau (RM-03). Il regroupe des poules de 3 à 4 joueurs (RM-12)
   * _Volume_ : maximum 4 
   * _Conservation_ : Q-02
   * _Opérations_ : Création des tableaux avant le tournoi
@@ -109,7 +109,7 @@ L'utilisateur ajoute un participant à la liste des participants en renseignant 
 **Exigences :**
 * **EF-01.1** Un participant est ajouté dans la liste avec ses informations (voir D-01).
 * **EF-01.2** L'utilisateur peut consulter la liste de tous les participants.
-* **EF-01.3** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+* **EF-01.3** L'ajout d'un participant est refusé si le numéro de licence figure déjà dans la liste.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'ajout d'un nouveau participant avec la licence "12345678" est refusé.
 
 ***
@@ -121,7 +121,7 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 **Exigences :**
 * **EF-02.1** L'utilisateur peut modifier les informations d'un participant existant.
     * _Critères d'acceptation_ : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
-* **EF-02.2** L'ajout ou la modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+* **EF-02.2** La modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-02.3** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * _Critères d'acceptation_ : Le participant "Pierre Dupont" est déjà dans la liste.
@@ -135,11 +135,11 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 L'utilisateur répartit les joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
 **Exigences :**
-* **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-03 et RM-12).
-    * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel génèrera 2 poules de 4 joueurs
+* **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-02, RM-03 et RM-12).
+    * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel génèrera 2 poules de 4 joueurs.
 * **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-01).
-* **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut regénérer une nouvelle composition des poules (voir RM-10).
-    * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont"
+* **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut régénérer une nouvelle composition des poules (voir RM-10).
+    * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont".
 * **EF-03.4** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
 ***
@@ -176,12 +176,12 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 
 #### F-06 : Enregistrement des scores de chaque match pour la fédération - _Charles LECLERCQ_
 
-Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
+Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération.
 
 **Exigences :**
 * EF-06.1 Les données de chaque match sont enregistrées après chaque match.
 * EF-06.2 Chaque match est introduit automatiquement dans un fichier pour la fédération.
-	* _Critère d’acceptation_ : Le fichier suit la structure demandé par la fédération (voir RM-09).
+	* _Critère d’acceptation_ : Le fichier suit la structure demandée par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
 
@@ -192,10 +192,10 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 Génère automatiquement les futures matchs.
 
 **Exigences** : 
-* **EF-07.1** Pour les matchs de poules sont générer juste avant le premier match.
-* **EF-07.2** Les matchs de poules sont des matchs entre chacun des joueurs d'une même poule.
-* **EF-07.3** Pendant la phase de tournoi, les joueurs doivent avoir fini leurs match précédent pour pouvoir être inscrit à un autre match.
-    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de finale il faut que les joueur ai fini leur match en huitième.
+* **EF-07.1** Les matchs de poules sont générés juste avant le premier match.
+* **EF-07.2** Les matchs de poule sont des matchs entre chacun des joueurs d'une même poule.
+* **EF-07.3** Pendant la phase de tournoi, les joueurs doivent avoir fini leur match précédent pour pouvoir être inscrits à un autre match.
+    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de finale il faut que les joueurs aient fini leur match en huitième.
 * **EF-07.4** Pendant la phase de tournoi, le joueur peut avancer dans le tournoi s'il a gagné son match précédent.
 
 **Données impliquées** : D-01 Participant D-03 Match
@@ -204,13 +204,13 @@ Génère automatiquement les futures matchs.
 
 #### F-08 : Automatiser la répartition des tables selon leurs disponibilités - _Antoine URGER_
 
-Répartir le prochain match à jouer sur une table en fonction d'une liste de tous les matchs et de son importance d'être jouer.
+Répartir le prochain match à jouer sur une table en fonction d'une liste de tous les matchs et de son importance d'être joué.
 
 **Exigences** : 
 * **EF-08.1** Pour la phase de poule, la liste des matchs doit privilégier les joueurs avec moins de matchs déjà joués.
     * _Critère d'acceptation_ : Si joueur 4 a encore un match avec joueur 2 et joueur 1, et qu'il a joué 1 seul match et que joueur 1 en a deux et que joueur 2 n'en n'a qu'un on privilégiera le match avec le joueur 2.
-* **EF-08.2** Pour la phase de tournoi, la liste des matchs prend en compte le tour sur lequel le match se trouve pour lui donné son importance.
-    * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart.
+* **EF-08.2** Pour la phase de tournoi, la liste des matchs prend en compte le tour sur lequel le match se trouve pour lui donner son importance.
+    * _Critère d'acceptation_ : Un match de huitième de finale sera plus important qu'un match de quart.
 * **EF-08.3** Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
 
 **Données impliquées** : D-01 Participant D-03 Match D-04 Table
@@ -223,17 +223,17 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 
 **Exigences :**
 
-* **EF-09.1** Le programme récupère tout les matchs qu’il y aura.
+* **EF-09.1** Le programme récupère tous les matchs qu’il y aura.
 * **EF-09.2** Le programme filtre les matchs qui sont en cours.
-* **EF-09.3** Le programme actualise la lise à chaque fois qu’un match est terminé.
+* **EF-09.3** Le programme actualise la liste à chaque fois qu’un match est terminé.
 
 **Données impliquées** : D-01 Participants, D-03 Match
 
 ### 3.2. Exigences non fonctionnelles
-* **ENF-01** Les données doivent être les mêmes entre les différents utilisateur.
+* **ENF-01** Les données doivent être les mêmes entre les différents utilisateurs.
 
 ## 4. Contraintes
-Le logiciel doit être simple d'utilisation, car il sera utilisée par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
+Le logiciel doit être simple d'utilisation, car il sera utilisé par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
 
 ## 5. Enveloppe budgétaire
 Aucun budget n'a été fixé pour le moment. M. Delvaux préfère d'abord vérifier que nous avons bien compris le déroulement de son tournoi, en lisant ce cahier des charges. Le budget sera discuté une fois le document validé.
