@@ -234,15 +234,14 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 Le logiciel doit être simple d'utilisation, car elle sera utilisée par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
 
 ## 5. Enveloppe budgétaire
-…
+Aucun budget n'a été fixé pour le moment. M. Delvaux préfère d'abord vérifier que nous avons bien compris le déroulement de son tournoi, en lisant ce cahier des charges. Le budget sera discuté une fois le document validé.
 
 ## 6. Planification et livrables
-Monsieur delvaux souhaite une version teste pour début novembre et aura besoin de la version final le premier week-end de décembre.
+M. Delvaux souhaite une version teste pour début novembre et aura besoin de la version final le premier week-end de décembre.
 
 ## 7. Questions ouvertes
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
-| Q-01 | Comment comptez-vous définir si un participant est jeune ou non? Demandez vous l'age ou simplement si il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
-| Q-02 | Que doit-on faire des donnée après le tournois |  |  | Ouverte |
-| Q-03 |  |  |  | Ouverte |
+| Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez vous l'âge ou simplement si il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
+| Q-02 | Que doit-on faire des données après le tournoi ? | M. Delvaux | D-01 | Ouverte |
