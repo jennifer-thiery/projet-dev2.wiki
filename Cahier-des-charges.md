@@ -230,7 +230,7 @@ Le logiciel doit être simple d'utilisation, car elle sera utilisée par M. Delv
 …
 
 ## 6. Planification et livrables
-…
+Monsieur delvaux souhaite une version teste pour début novembre et aura besoin de la version final le premier week-end de décembre.
 
 ## 7. Questions ouvertes
 
