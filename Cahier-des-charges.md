@@ -25,62 +25,62 @@ Chaque année, le TTC Les Raquettes du Bois organise l'Open de la Saint-Nicolas.
 M. Delvaux souhaiterait donc disposer d'un logiciel qui lui permette de gérer le tournoi de A à Z. Il pourrait y ajouter les joueurs, générer les poules, imprimer les feuilles de match, encoder les scores et obtenir le classement final.
 
 ### 1.2. Objectif du client
-Avoir une solution informatique qui lui permet de noter les données du tournoi qui permet de limité le nombre d'erreur en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capabale de restrancrire tout les matchs dans une liste qui sera prette à entre envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
+Avoir une solution informatique qui lui permette de noter les données du tournoi et qui permet de limiter le nombre d'erreurs en automatisant des tâches comme la répartition des joueurs pour les poules et pour le tableau. La solution informatique doit aussi être capable de retranscrire tout les matchs dans une liste qui sera prête à être envoyée à la fédération de manière à éviter de devoir tout retranscrire à la main et à ne plus avoir de problème de retranscription.
 
 ## 2. Description générale
 ### 2.1. Vue d’ensemble du produit
 Ce logiciel a pour but d’informatiser la gestion du tournoi de tennis de table afin de gagner du temps et de limiter les erreurs. Il centralise les informations et gère automatiquement les poules, l’arbre et l’enchaînement des matchs pendant le tournoi. Il permet également d’exporter les résultats pour la fédération.
 
 ### 2.2. Profils utilisateur
-Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet, et 2 membres du commité. M. Delvaux est responsable du tournoi et désire remplacer les Excel avec un outils plus fiable. Les membres du commité vont aider pendant le déroulement du tournoi. M. Delvaux désire que l'outils puisse l'aider depuis l'encodage des inscriptions jusque pendant le déroulement du tournoi. Il veux le contrôle sur tout.
+Ce produit est destiné à 3 utilisateurs : M. Delvaux, commanditaire du projet, et 2 membres du comité. M. Delvaux est responsable du tournoi et désire remplacer les Excel avec un outil plus fiable. Les membres du comité vont aider pendant le déroulement du tournoi. M. Delvaux désire que l'outil puisse l'aider depuis l'encodage des inscriptions jusque pendant le déroulement du tournoi. Il veut le contrôle sur tout.
 
 ### 2.3. Périmètre
 Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscriptions jusqu’aux résultats finaux. Il comprend :
-- La gestion des participants et de leurs inscriptions aux tableaux.
-- La génération des poules et de l’arbre du tournoi.
-- L’organisation des matchs et leur affectation aux tables.
-- L’impression des feuilles de match.
-- L’encodage des scores et le calcul des classements.
-- L’export des résultats pour la fédération.
+* La gestion des participants et de leurs inscriptions aux tableaux.
+* La génération des poules et de l’arbre du tournoi.
+* L’organisation des matchs et leur affectation aux tables.
+* L’impression des feuilles de match.
+* L’encodage des scores et le calcul des classements.
+* L’export des résultats pour la fédération.
 
 
 ### 2.4. Règles métier
-* **RM-01** Les participants doivent être réparti en fonction de leur classement fédéral.
+* **RM-01** Les participants d'un tableau sont classés selon leur classement fédéral (du meilleur au moins bon), puis répartis dans les poules en serpentin : le meilleur est placé en poule A, le deuxième en poule B et ainsi de suite jusqu'à la dernière poule. On repart ensuite dans l'autre sens.
 * **RM-02** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
-* **RM-03** Le tournoi est séparer en 4 niveaux : 
+* **RM-03** Le tournoi est séparé en 4 niveaux : 
     * Les jeunes (moins de 15 ans)
-    * Débutant (NC à E0)
-    * Intermédiaires (D6 à D0)
-    * Confirmés (C6 et au-dessus)
+    * Débutants (classement NC à E0)
+    * Intermédiaires (classement D6 à D0)
+    * Confirmés (classement C6 et au-dessus)
 * **RM-04** Un joueur peut être sur maximum 2 tableaux à la fois.
 * **RM-05** Un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais un adulte ne peut pas jouer dans le tableau des jeunes.
-* **RM-06** Un participant peut jouer dans le tableau qui correspond à son classement et le classement juste au-dessus, mais jamais celui en-dessous.
-* **RM-07** Un résultat n'est Officiel que si le participant possède une licence
+* **RM-06** Un participant peut jouer dans le tableau qui correspond à son classement et le classement juste au-dessus, mais jamais celui en dessous.
+* **RM-07** Un résultat n'est officiel que si le participant possède une licence.
 * **RM-08** Un score ne peut pas être modifié une fois entré.
-* **RM-09** Les matchs doivent être envoyé à la fédération avec le numéro de license de chaque joueur et le score set par set.
+* **RM-09** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
 * **RM-10** Un participant qui se retire avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
-* **RM-11** Un participant attendu à une table mais ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
+* **RM-11** Un participant attendu à une table qui ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
     * s'il a joué moins de la moitié de ses matchs de poule, tous ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
 * **RM-12** Chaque poule compte 3 ou 4 joueurs.
 
 ### 2.5. Données
-* **D-01 Participant :** Un participant est défini par leur nom, leur prénom, leur numéro de licence, leur club, leur classement fédéral, leur email et leur numéro de téléphone.
+* **D-01 Participant :** Un participant est défini par son nom, son prénom, son numéro de licence, son club, son classement fédéral, son email et son numéro de téléphone.
   * _Volume_ : 80 à 120 participants.
   * _Conservation_ : Q-02
-  * _Opérations_ : Ajouter un participant, modier ses informations, supprimer un participant avant le tournois ou (peut-etre après ? Q-02)
+  * _Opérations_ : Ajouter un participant, modifier ses informations, supprimer un participant avant le tournoi ou (peut-être après ? Q-02)
 
-* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03) Il regroupe des poule de 3 à 4 joueur (RM-12)
-  * _Volume_ : maximun 4 
+* **D-02 Tableau :** Un tableau est un regroupement de match dans un certain niveau (RM-03). Il regroupe des poules de 3 à 4 joueurs (RM-12)
+  * _Volume_ : maximum 4 
   * _Conservation_ : Q-02
-  * _Opérations_ : Crétion des tableau avant le tournoi
+  * _Opérations_ : Création des tableaux avant le tournoi
 
-* **D-03 Match :** Un match est défini par les participants au  match ainsi que son résultat (F-NEW ajout resultat match)
-  * _Volume_ : Dépend du nombres d'inscrit
+* **D-03 Match :** Un match est défini par les participants au match ainsi que son résultat (F-NEW ajout résultat match)
+  * _Volume_ : Dépend du nombre d'inscrits
   * _Conservation_ : Q-02
-  * _Opérations_ : ajout automatique des matchs d'un tournoi. ajout d'un résultat après le match
+  * _Opérations_ : Ajout automatique des matchs d'un tournoi, ajout d'un résultat après le match
 
-* **D-04 Table :** Une table peut etre soit libre soit occupé pa
+* **D-04 Table :** Une table peut être soit libre soit occupée
   * _Volume_ : 12 tables
   * _Conservation_ : Toujours
   * _Opérations_ : Mettre à jour le match en cours sur la table
@@ -93,12 +93,12 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 | F-01 | Ajouter des participants manuellement dans le logiciel | Indispensable |
 | F-02 | Gérer la liste des participants | Indispensable |
 | F-03 | Répartir les joueurs dans les différentes poules selon leurs niveaux | Indispensable |
-| F-04 | Gestion des scores dans chaques poules | Indispensable |
-| F-05 | Ajout des gagnants de chaques poules dans l'arbre du tournoi | Indispensable |
-| F-06 | Enregistrement des scores de chaques matches pour la fédération | Indispensable |
-| F-07 | Gérer l'avancement des matches dans le tableau | Indispensable | 
+| F-04 | Gestion des scores dans chaque poule | Indispensable |
+| F-05 | Ajout des gagnants de chaque poule dans l'arbre du tournoi | Indispensable |
+| F-06 | Enregistrement des scores de chaque match pour la fédération | Indispensable |
+| F-07 | Gérer l'avancement des matchs dans le tableau | Indispensable | 
 | F-08 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
-| F-09 | Afficher la liste des prochains matches | Optionnel |
+| F-09 | Afficher la liste des prochains matchs | Optionnel |
 
 ***
 
@@ -132,15 +132,15 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 
 #### F-03 : Répartir les joueurs dans les différentes poules selon leurs niveaux - _Jennifer THIERY_
 
-L'utilisateur lance la répartition des joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
+L'utilisateur répartit les joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
 **Exigences :**
 * **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-03 et RM-12).
-    * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel généra 2 poules de 4 joueurs
+    * _Critères d'acceptation_ : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel génèrera 2 poules de 4 joueurs
 * **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-01).
 * **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut regénérer une nouvelle composition des poules (voir RM-10).
-    * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition ou les nouvelles poules ne contiennent plus "Pierre Dupont"
-* **EF-03.3** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
+    * _Critères d'acceptation_ : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont"
+* **EF-03.4** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
 ***
 
@@ -152,7 +152,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 * **EF-04.1** Le logiciel doit permettre d'encoder les scores des matchs.
     * _Critère d'acceptation_ : Les scores encodés sont enregistrés et le classement se met à jour automatiquement.
 * **EF-04.2** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
-* **EF-04.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport Victoire/ défaite, et tirage au sort si nécessaire.
+* **EF-04.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport victoire/défaite et tirage au sort si nécessaire.
     * _Critère d'acceptation_ : En cas d'égalité, le logiciel applique correctement les règles de départage.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
@@ -167,49 +167,51 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 * **EF-05.1** Le logiciel doit sélectionner automatiquement les deux premiers joueurs de chaque poule.
     * _Critère d'acceptation_ : Les deux premiers de chaque poule sont correctement ajoutés dans l'arbre de leur tableau.
 * **EF-05.2** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
-* **EF-05.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. Si il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
+* **EF-05.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. S'il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
     * _Critère d'acceptation_ : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
 **Données impliquées :** D-01 Participant , D-02 Tableau , D-03 Match
 
 ***
 
-#### F-06 : Enregistrement des scores de chaques matchs pour la fédération - _Charles LECLERCQ_
+#### F-06 : Enregistrement des scores de chaque match pour la fédération - _Charles LECLERCQ_
 
 Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste pour permettre l’envoi à la fédération
 
 **Exigences :**
-* EF-06.1 Les données de chaques match sont enregistré après chaque match.
-* EF-06.2 Chaque matchs est introduit automatiquement dans un fichier pour la fédération.
+* EF-06.1 Les données de chaque match sont enregistrées après chaque match.
+* EF-06.2 Chaque match est introduit automatiquement dans un fichier pour la fédération.
 	* _Critère d’acceptation_ : Le fichier suit la structure demandé par la fédération (voir RM-09).
 
 **Données impliquées** : D-01 participant, D-03 Match
 
 ***
 
-#### F-07 Gérer l'avancement des matches dans le tableau - _Antoine URGER_
+#### F-07 : Gérer l'avancement des matchs dans le tableau - _Antoine URGER_
 
-Génere automatiquement les futures matches.
+Génère automatiquement les futures matchs.
 
-**Exigence** : 
-* EF-07.1 Pour les matches de poules sont générer juste avant le premier match.
-* EF-07.2 Les matches de poules sont des matches entre chaqun des joueurs d'une meme poule.
-* EF-07.3 Pendant la phase de tournoi, les joueurs doivent avoir finir leurs match précedent pour pouvoir etre inscrit à un autre match.
-    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de final il faut que les joueur ai fini leur match en huitième.
-* EF-07-4 Pendant la phase de tournoi, le joueur peut avancer dans le tournoi si il a gagner son précédent match.
+**Exigences** : 
+* **EF-07.1** Pour les matchs de poules sont générer juste avant le premier match.
+* **EF-07.2** Les matchs de poules sont des matchs entre chacun des joueurs d'une même poule.
+* **EF-07.3** Pendant la phase de tournoi, les joueurs doivent avoir fini leurs match précédent pour pouvoir être inscrit à un autre match.
+    * _Critère d'acceptation_ : Si on essaie de créer un match en quart de finale il faut que les joueur ai fini leur match en huitième.
+* **EF-07.4** Pendant la phase de tournoi, le joueur peut avancer dans le tournoi s'il a gagné son match précédent.
 
-**Données inpliquées** : D-01 Participant D-03 Match
+**Données impliquées** : D-01 Participant D-03 Match
 
 ***
 
-#### F-08 Automatiser la répartition des tables selon leurs disponibilités - _Antoine URGER_
+#### F-08 : Automatiser la répartition des tables selon leurs disponibilités - _Antoine URGER_
 
-Repartir le prochain match à jouer sur une table en fonction d'une liste de tout les match et de son importance d'etre jouer.
-* EF-08.1 Pour la phase de poule, la liste des match doit privilégier les joueurs avec moins de match déjà jouer.
-    * _Critère d'acceptation_ : Si joueur 4 à encore un match avec 2 et 1 et qu'il a jouer 1 seul match que joueur 1 en a 2 et que joueur 2 n'en n'a qu'un on privilègera le match avec le joueur 2.
-* EF-08.2 Pour la phase de tournoi, la liste des match prend en compte le tour sur lequel le match se trouve pour lui donné son importance.
+Répartir le prochain match à jouer sur une table en fonction d'une liste de tous les matchs et de son importance d'être jouer.
+
+**Exigences** : 
+* **EF-08.1** Pour la phase de poule, la liste des matchs doit privilégier les joueurs avec moins de matchs déjà joués.
+    * _Critère d'acceptation_ : Si joueur 4 a encore un match avec joueur 2 et joueur 1, et qu'il a joué 1 seul match et que joueur 1 en a deux et que joueur 2 n'en n'a qu'un on privilégiera le match avec le joueur 2.
+* **EF-08.2** Pour la phase de tournoi, la liste des matchs prend en compte le tour sur lequel le match se trouve pour lui donné son importance.
     * _Critère d'acceptation_ : Un match de huitième de final sera plus important qu'un match de quart.
-* EF-08.3 Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
+* **EF-08.3** Dès qu'un match sur une table est fini on y affecte le match le plus important dans la liste des matchs.
 
 **Données impliquées** : D-01 Participant D-03 Match D-04 Table
 
@@ -221,27 +223,27 @@ Les matchs sont affichés selon leur ordre et la disponibilité des joueurs. Les
 
 **Exigences :**
 
-* EF-08.1 Le programme récupère tout les matchs qu’il y aura.
-* EF-08.2 Le programme filtre les matchs qui sont en cours.
-* EF-08.3 Le programme actualise la lise à chaque fois qu’un match est terminé.
+* **EF-09.1** Le programme récupère tout les matchs qu’il y aura.
+* **EF-09.2** Le programme filtre les matchs qui sont en cours.
+* **EF-09.3** Le programme actualise la lise à chaque fois qu’un match est terminé.
 
 **Données impliquées** : D-01 Participants, D-03 Match
 
-### 3.2. Exigences non-fonctionnelles
-* **ENF-01** Les données Doivent les meme entre les différents utilisateur.
+### 3.2. Exigences non fonctionnelles
+* **ENF-01** Les données doivent être les mêmes entre les différents utilisateur.
 
 ## 4. Contraintes
-Le logiciel doit être simple d'utilisation, car elle sera utilisée par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
+Le logiciel doit être simple d'utilisation, car il sera utilisée par M. Delvaux et deux membres du comité qui sont peu à l'aise avec l'informatique.
 
 ## 5. Enveloppe budgétaire
 Aucun budget n'a été fixé pour le moment. M. Delvaux préfère d'abord vérifier que nous avons bien compris le déroulement de son tournoi, en lisant ce cahier des charges. Le budget sera discuté une fois le document validé.
 
 ## 6. Planification et livrables
-M. Delvaux souhaite une version teste pour début novembre et aura besoin de la version final le premier week-end de décembre.
+M. Delvaux souhaite une version test pour début novembre et aura besoin de la version finale le premier week-end de décembre.
 
 ## 7. Questions ouvertes
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
-| Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez vous l'âge ou simplement si il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
+| Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez-vous l'âge ou simplement s'il/elle a moins de 15 ans ?  | M. Delvaux  | RM-05  | Ouverte |
 | Q-02 | Que doit-on faire des données après le tournoi ? | M. Delvaux | D-01 | Ouverte |
