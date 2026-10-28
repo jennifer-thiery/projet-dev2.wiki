@@ -82,10 +82,12 @@ Avoir la liste des participants.
 
 ### Scénarios alternatifs
 **2.a Le joueur n'existe pas** : si le joueur n'existe pas, un message d'erreur est affiché.
-**4.a La modification n'est pas possible** : si le joueur 
+**4.a La modification n'est pas possible** : si la license existe déjà, un message d'erreur est affiché et la modification n'est pas faites.
+
 
 ### Traçabilité
-...
+* **Exigences couvertes** : EF-2.1 à EF-2.3 
+*  **Données impliquées** : D-01 Particpant
 
 
 ## F-03 Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine Urger*
