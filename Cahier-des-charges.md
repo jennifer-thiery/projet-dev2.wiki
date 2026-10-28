@@ -55,23 +55,23 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 * **RM-02** Un jeune (moins de 15 ans) peut jouer dans les tableaux adultes mais un adulte ne peut pas jouer dans le tableau des jeunes.
 * **RM-03** Un participant peut jouer dans le tableau qui correspond à son classement et le classement juste au-dessus, mais jamais celui en dessous.
 * **RM-04** Un joueur peut être sur maximum 2 tableaux à la fois.
-
+* **RM-05** Un tableau doit au moins avoir six inscrits, sinon ce tableau sera fusionné avec un tableau voisin.
 
 #### 2.4.2. Composition des poules
-* **RM-05** Chaque poule compte 3 ou 4 joueurs.
-* **RM-06** Les participants d'un tableau sont classés selon leur classement fédéral (du meilleur au moins bon), puis répartis dans les poules en serpentin : le meilleur est placé en poule A, le deuxième en poule B et ainsi de suite jusqu'à la dernière poule. On repart ensuite dans l'autre sens.
-* **RM-07** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
+* **RM-06** Chaque poule compte 3 ou 4 joueurs.
+* **RM-07** Les participants d'un tableau sont classés selon leur classement fédéral (du meilleur au moins bon), puis répartis dans les poules en serpentin : le meilleur est placé en poule A, le deuxième en poule B et ainsi de suite jusqu'à la dernière poule. On repart ensuite dans l'autre sens.
+* **RM-08** Il est préférable de ne pas avoir deux joueurs d'un même club dans une même poule.
 
 #### 2.4.3. Déroulement du tournoi
-* **RM-08** Un participant qui se retire avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
-* **RM-09** Un participant attendu à une table qui ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
+* **RM-09** Un participant qui se retire avant le début du tournoi est retiré de la liste des inscrits et les poules sont réajustées. Le tournoi est considéré comme commencé dès que le premier match est lancé. À partir de ce moment, un participant ne peut plus être supprimé de la liste.
+* **RM-10** Un participant attendu à une table qui ne se présente pas, est déclaré forfait. Il reste dans la liste et la règle suivante s'applique (article 7 du règlement) :
     * s'il a joué moins de la moitié de ses matchs de poule, toutes ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
 
 #### 2.4.4. Résultats
-* **RM-10** Un score ne peut pas être modifié une fois entré.
-* **RM-11** Un résultat n'est officiel que si le participant possède une licence.
-* **RM-12** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
+* **RM-11** Un score ne peut pas être modifié une fois entré.
+* **RM-12** Un résultat n'est officiel que si le participant possède une licence.
+* **RM-13** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par son nom, son prénom, son numéro de licence, son club, son classement fédéral, son email et son numéro de téléphone.
@@ -79,7 +79,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
   * _Conservation_ : Q-02
   * _Opérations_ : Ajouter un participant, modifier ses informations, supprimer un participant avant le tournoi ou (peut-être après ? Q-02)
 
-* **D-02 Tableau :** Un tableau est un regroupement de matchs dans un certain niveau (RM-01). Il regroupe des poules de 3 à 4 joueurs (RM-05)
+* **D-02 Tableau :** Un tableau est un regroupement de matchs dans un certain niveau (RM-01). Il regroupe des poules de 3 à 4 joueurs (RM-06)
   * *Volume* : maximum 4 
   * _Conservation_ : Q-02
   * _Opérations_ : Création des tableaux avant le tournoi
@@ -144,8 +144,8 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
     * *Critères d'acceptation* : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-02.3** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * *Critères d'acceptation* : Le participant "Pierre Dupont" est déjà dans la liste.
-        * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se retire. La suppression est accepté (voir RM-08).
-        * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-09).
+        * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se retire. La suppression est accepté (voir RM-09).
+        * Le tournoi a déjà commencé : L'utilisateur tente de supprimer "Pierre Dupont". La suppression est refusé (voir RM-10).
 
 **Données impliquées** : D-01 Participant
 
@@ -156,10 +156,10 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 L'utilisateur répartit les joueurs inscrits dans un tableau en plusieurs poules. Le logiciel forme les poules selon le classement fédéral des joueurs et leur club, puis l'utilisateur peut consulter la composition de chaque poule de chaque tableau.
 
 **Exigences :**
-* **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-01, RM-05 et RM-07).
+* **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-01, RM-06 et RM-08).
     * *Critères d'acceptation* : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel génèrera 2 poules de 4 joueurs.
-* **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-06).
-* **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut régénérer une nouvelle composition des poules (voir RM-08).
+* **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-07).
+* **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut régénérer une nouvelle composition des poules (voir RM-09).
     * *Critères d'acceptation* : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont".
 * **EF-03.4** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
@@ -204,7 +204,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 **Exigences :**
 * EF-06.1 Les données de chaque match sont enregistrées après chaque match.
 * EF-06.2 Tout les matchs, après le tournoi, sont introduits automatiquement dans un fichier pour la fédération.
-	* *Critère d'acceptation* : Le fichier suit la structure demandée par la fédération (voir RM-12).
+	* *Critère d'acceptation* : Le fichier suit la structure demandée par la fédération (voir RM-13).
 
 **Données impliquées** : D-01 participant, D-03 Match
 
