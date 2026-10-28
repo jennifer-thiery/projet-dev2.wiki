@@ -4,7 +4,7 @@
 * **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
 * **Historique de version :**
   * v1 : 05/10/2026 - Version initiale
-  * v2 : 28/10/2026 - Ajout de la définition du MVP
+  * v2 : 28/10/2026 - Ajout de la définition du MVP et fonctionalité optionnel
 
 ### Convention d’identification
 
@@ -110,7 +110,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 | F-09 | Afficher la liste des prochains matchs | Optionnel |
 | F-10 | Importer les participants depuis un Excel existant | Optionnel |
 
-Le MVP ...
+Le MVP se compose de F-01 et F-03 en version allégée. Le client pourra ajouter des participants et afficher les poules.
 
 ***
 
