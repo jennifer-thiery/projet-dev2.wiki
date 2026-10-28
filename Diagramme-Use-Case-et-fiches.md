@@ -100,31 +100,64 @@
 ...
 
 
-## F-04 Gestion des scores dans chaque poule
+## F-04 Gestion des scores dans chaque poule - *Nathan Gosiau*
 
 **Historique de version :**
-* v1 : .../.../2026 - Version initiale F-04
+* v1 : 28/10/2026 - Version initiale F-04
 
 ### Résumé
-...
+Le responsable encode le resultat d'un match d'une des poule. et le logiciel va sauvegarder le score pour mettre a jour le clasement de la poule.
 
 ### Acteurs
-...
+- M. Delvaux
+- Un membre du comité
 
 ### Préconditions
-...
+- Les 2 participants sont dans la même poule
+- le score est le score final du match
+- il faut les scores et un gagnant
 
 ### Postconditions
-...
+* Si le l'encodage est bon :
+- le score et le gagnant sont enregistrer
 
+* Si le l'encodage n'est pas bon :
+- le resultat n'est pas enregistrer
+ 
 ### Scénario nominal
-...
+1. le responsable selectionne le match 
+2. l'utilisateur entre le score du match
+3. le logiciel verifie que le match n'a pas déjà été jouer
+4. le logiciel demande si on est sur que le score est bon car il n'est plus modifiable
+5. le logiciel enregistre les scores et détermine le vaiqueur
+6. le logiciel confirme que le score a bien été enregistrer
 
 ### Scénarios alternatifs
-...
+A1 - l'encodeage des scores est mauvais (étapes 2)
+1. le logiciel refuse de sauvegarder 
+2. le logiciel demande de réentrer les valeurs
+
+A2 - le score ne détermine pas le gagnant (partie 2)
+1. le logiciel deamnde qui a gagner le tirage au sort 
+2. le logiciel enregistre le score et ajoute le gagnant entrer par le responsable
+ 
+A3 - le match a déjà été jouer (partie 3)
+1. 1. le logiciel refuse de sauvegarder 
+2. le logiciel annonce que se match a déjà été jouer 
 
 ### Traçabilité
-...
+- *EF-04.1* : encodage des scores, enregistrement et actualisation du classement.
+- *EF-04.2* : classement selon le nombre de victoires.
+- *EF-04.3* : application des règles de départage.
+- *RM-10*   : impossibilité de modifier un score enregistré.
+- *RM-12*   : conservation des scores set par set nécessaires à l’export fédéral, traité dans F-06.
+- *Données impliquées* : D-01 Participant, D-02 Tableau et D-03 Match
+
+EF-04.2 : classement selon le nombre de victoires.
+
+EF-04.3 : application des règles de départage.
+
+RM-10 : impossibilité de modifier un score enregistré.
 
 
 ## F-05 Ajout des gagnants de chaque poule dans l'arbre du tournoi
