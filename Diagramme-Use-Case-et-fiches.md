@@ -19,31 +19,40 @@
 * [F-09 Afficher la liste des prochains matchs](#f-09-afficher-la-liste-des-prochains-matchs)
 
 
-## F-01 Ajouter des participants manuellement dans le logiciel
+## F-01 Ajouter des participants manuellement dans le logiciel - *Jennifer THIERY*
 
 **Historique de version :**
-* v1 : .../.../2026 - Version initiale F-01
+* v1 : 28/10/2026 - Version initiale F-01
 
 ### Résumé
-...
+L'utilisateur peut ajouter un participant en introduisant ses informations (nom, prénom, numéro de licence etc.).
 
 ### Acteurs
-...
+* **Acteur principal** : Utilisateur
+* **Acteurs secondaires** : Aucun
 
 ### Préconditions
-...
+* Aucun
 
 ### Postconditions
-...
+* **En cas de succès** : Le nouveau joueur est ajouté à la liste des participants.
+* **En cas d'échec** : Aucune modification n'est faite à la liste des participants.
 
 ### Scénario nominal
-...
+1. L'utilisateur encode le numéro de licence du participant.
+2. Le logiciel vérifie le numéro de licence n'est pas déjà présent dans la liste.
+3. L'utilisateur encode les autres informations du participant.
+4. Le logiciel vérifie que toutes les informations sont complétés.
+5. Le logiciel enregistre les informations et ajoute le nouveau joueur dans la liste des participants.
+6. Le logiciel affiche la liste de tous les participants.
 
 ### Scénarios alternatifs
-...
+* **2.a. Numéro de licence existant** : si le numéro de licence est déjà dans la liste, l'ajout est refusé avec un message d'erreur explicatif.
+* **4.a. Information manquante** : si une des informations du participant est vide, l'ajout est refusé avec un message d'erreur explicatif.
 
 ### Traçabilité
-...
+* **Exigences couvertes** : EF-01.1 à EF-01.3
+* **Données impliquées** : D-01 Participant
 
 
 ## F-02 Gérer la liste des participants
