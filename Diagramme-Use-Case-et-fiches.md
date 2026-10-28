@@ -88,31 +88,38 @@ Avoir la liste des participants.
 ...
 
 
-## F-03 Répartir les joueurs dans les différentes poules selon leurs niveaux
+## F-03 Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine Urger*
 
 **Historique de version :**
 * v1 : .../.../2026 - Version initiale F-03
 
 ### Résumé
-...
+Crée des poules de 3 ou 4 joueurs.
 
 ### Acteurs
-...
+M.durant
 
 ### Préconditions
-...
+Au moins 3 joueurs doivent etre présent dans le tableau de la poules.
 
 ### Postconditions
-...
+Des poules auront été créé. 
 
 ### Scénario nominal
-...
+1. l'utilisateur demande la création des poules.
+2. Les joueurs sont répartis dans des poules par groupes de 4 ou 3.
+3. les poules sont créés.
+
 
 ### Scénarios alternatifs
-...
+2b. Il n'y a pas assez de joueurs. (crash total de l'aplication)
 
 ### Traçabilité
-...
+* ** Exigences couvertes ** : EF-03.1 à EF-03.4
+* ** Règles métier appliquées ** : RM-01, RM-05, RM-06 et RM-07
+* ** Données impliquées ** : D-02, D-05
+
+
 
 
 ## F-04 Gestion des scores dans chaque poule - *Nathan Gosiau*
