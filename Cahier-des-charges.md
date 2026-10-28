@@ -4,6 +4,7 @@
 * **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
 * **Historique de version :**
   * v1 : 05/10/2026 - Version initiale
+  * v2 : 28/10/2026 - Ajout de la définition du MVP
 
 ### Convention d’identification
 
@@ -95,7 +96,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 
 ## 3. Exigences
 ### 3.1. Exigences fonctionnelles
-#### Vue d'ensemble
+#### Vue d'ensemble et MVP
 | ID | Fonctionnalité | Priorité |
 | :--- | :--- | :--- |
 | F-01 | Ajouter des participants manuellement dans le logiciel | Indispensable |
@@ -107,6 +108,9 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 | F-07 | Gérer l'avancement des matchs dans le tableau | Indispensable | 
 | F-08 | Automatiser la répartition des tables selon leurs disponibilités | Optionnel |
 | F-09 | Afficher la liste des prochains matchs | Optionnel |
+| F-10 | Importer les participants depuis un Excel existant | Optionnel |
+
+Le MVP ...
 
 ***
 
@@ -132,6 +136,7 @@ Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou su
 * **EF-02.1** L'utilisateur peut modifier les informations d'un participant existant.
     * *Critères d'acceptation* : L'utilisateur change le classement de "Pierre Dupont". La modification est enregistrée et visible dans la liste.
 * **EF-02.2** La modification d'un participant est refusé si le numéro de licence figure déjà dans la liste.
+    * *Critères d'acceptation* : Le participant "Pierre Dupont" avec la licence "12345678" est déjà dans la liste. L'utilisateur modifie la licence de "Martin Dubois" en "12345678", déjà attribuée à "Pierre Dupont". La modification est refusée, car ce numéro de licence appartient à un autre joueur.
 * **EF-02.3** L'utilisateur peut supprimer un participant, à condition que le tournoi n'ait pas encore commencé.
     * *Critères d'acceptation* : Le participant "Pierre Dupont" est déjà dans la liste.
         * Le tournoi n'a pas encore commencé : L'utilisateur supprime "Pierre Dupont" qui se retire. La suppression est accepté (voir RM-08).
