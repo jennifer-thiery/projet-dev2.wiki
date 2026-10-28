@@ -68,10 +68,13 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
     * s'il a joué moins de la moitié de ses matchs de poule, toutes ses rencontres sont effacées;
     * sinon, ses résultats sont conservés et ses matchs restants sont perdus par forfait.
 
-#### 2.4.4. Résultats
-* **RM-11** Un score ne peut pas être modifié une fois entré.
-* **RM-12** Un résultat n'est officiel que si le participant possède une licence.
-* **RM-13** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
+#### 2.4.4. Déroulement d'un match
+* **RM-11** Un match ce joue en maximum 5 sets de 11 points, avec 2 points d'écart à chaque set.
+
+#### 2.4.5. Résultats
+* **RM-12** Un score ne peut pas être modifié une fois entré.
+* **RM-13** Un résultat n'est officiel que si le participant possède une licence.
+* **RM-14** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par son nom, son prénom, son numéro de licence, son club, son classement fédéral, son email et son numéro de téléphone.
@@ -204,7 +207,7 @@ Les matchs sont enregistrés automatiquement dans un fichier sous forme de liste
 **Exigences :**
 * EF-06.1 Les données de chaque match sont enregistrées après chaque match.
 * EF-06.2 Tout les matchs, après le tournoi, sont introduits automatiquement dans un fichier pour la fédération.
-	* *Critère d'acceptation* : Le fichier suit la structure demandée par la fédération (voir RM-13).
+	* *Critère d'acceptation* : Le fichier suit la structure demandée par la fédération (voir RM-14).
 
 **Données impliquées** : D-01 participant, D-03 Match
 

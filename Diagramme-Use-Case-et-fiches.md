@@ -160,5 +160,5 @@ A2 - le score ne détermine pas le gagnant (partie 2)
 
 ### Traçabilité
 * **Exigences couvertes** : EF-04.1 à EF-03.3
-* **Règles métier appliquées** : RM-11, RM-13
+* **Règles métier appliquées** : RM-11, RM-12, RM-14
 * **Données impliquées** : D-01 Participant, D-02 Tableau, D-03 Match
