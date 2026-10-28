@@ -94,6 +94,11 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
   * _Conservation_ : Toujours
   * _Opérations_ : Mettre à jour le match en cours sur la table
 
+* **D-05 Poule :** Une poule est défini par les participants dedans et les résultats des matchs
+  * *Volume* : Dépend du nombre d'inscrits
+  * _Conservation_ : Q-02
+  * _Opérations_ : Creation des poules en fonction du nombre de participants au début du tournoi
+
 ## 3. Exigences
 ### 3.1. Exigences fonctionnelles
 #### Vue d'ensemble et MVP
@@ -158,7 +163,7 @@ L'utilisateur répartit les joueurs inscrits dans un tableau en plusieurs poules
     * *Critères d'acceptation* : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont".
 * **EF-03.4** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
 
-**Données impliquées** : D-02 Tableau
+**Données impliquées** : D-02 Tableau, D-05 Poule
 
 ***
 
@@ -173,7 +178,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
 * **EF-04.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport victoire/défaite et tirage au sort si nécessaire.
     * *Critère d'acceptation* : En cas d'égalité, le logiciel applique correctement les règles de départage.
 
-**Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match
+**Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match, D-05 Poule
 
 ***
 
@@ -188,7 +193,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
 * **EF-05.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. S'il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
     * *Critère d'acceptation* : L'arbre respecte le placement des joueurs et gère les places manquantes.
 
-**Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match
+**Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match, D-05 Poule
 
 ***
 
