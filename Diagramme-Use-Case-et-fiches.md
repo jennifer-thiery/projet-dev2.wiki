@@ -61,22 +61,28 @@ L'utilisateur peut ajouter un participant en introduisant ses informations (nom,
 * v1 : .../.../2026 - Version initiale F-02
 
 ### Résumé
-...
+Après avoir ajouter des participants, l'utilisateur peut ensuite modifier ou supprimer des participants.
 
 ### Acteurs
-...
-
+* **Acteur principal** : M. Delvaux
+* **Acteurs secondaire** : Aucun
 ### Préconditions
-...
+Avoir la liste des participants.
 
 ### Postconditions
-...
+* **En cas de succès** : le joueur est correctement modifié ou supprimé.
+* **En cas d'echec** : aucune modification n'est apportée et un message d'erreur s'affiche.
 
 ### Scénario nominal
-...
+1. L'utilisateur sélectionne un joueur.
+2. Le logiciel vérifie si le joueur existe.
+3. L'utilisateur modifie des infos du joueur.
+4. Le logiciel vérifie si les modifications sont possibles.
+5. Le logiciel effectue et enregistre les modifications.
 
 ### Scénarios alternatifs
-...
+**2.a Le joueur n'existe pas** : si le joueur n'existe pas, un message d'erreur est affiché.
+**4.a La modification n'est pas possible** : si le joueur 
 
 ### Traçabilité
 ...
