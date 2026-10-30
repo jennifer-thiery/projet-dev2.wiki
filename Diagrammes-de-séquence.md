@@ -6,10 +6,20 @@
 
 ## F-03
 
-## F-04
+## F-04 - F-04 Gestion des scores dans chaque poule - Nathan Gosiau
 
 ![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-04.drawio.svg)<br>
 *[Télécharger le Diagramme de Séquence](images/diagrammes/Diagramme_Sequence_F-04.drawio.svg)*
+
+Ce diagramme montre comment le responsable enregistre le résultat d’un match en suivant le scénario de F-04 ou celui ci n'a pas de gagnant.
+
+Dans ce cas, si le score ne donne pas de gagnant, le responsable va indiqué lui même qui est le gagnant. ceci est represnenter dans la boite alt.
+
+Le responsable dois confirmer avant l'enregistrement, car le resultat est définitif et non modifiable. Le classement est mis à jour après sauvegarde réussie.
+
+
+
+
 
 * **Historique de version :**
   * v1 : 28/10/2026 - Version initiale et ajout diagramme de séquence de F-04
