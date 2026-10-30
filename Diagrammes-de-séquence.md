@@ -8,7 +8,7 @@
 
 ## F-04
 
-![Diagramme de classe](images/diagrammes/Diagramme_Séquence_F-04.drawio.svg)<br>
+![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Séquence_F-04.drawio.svg)<br>
 *[Télécharger le Diagramme de classe](images/diagrammes/Diagramme_Séquence_F-04.drawio.svg)*
 
 * **Historique de version :**
