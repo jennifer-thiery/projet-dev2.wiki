@@ -4,13 +4,13 @@
 
 ## F-02
 
-## F-03
+## F-03 - Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine URGER*
 ![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)<br>
 *[Télécharger le Diagramme de Séquence](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)
 
 Ce diagramme montre comment le responsable récupère les poules. 
 
-## F-04 - F-04 Gestion des scores dans chaque poule - Nathan Gosiau
+## F-04 - F-04 Gestion des scores dans chaque poule - *Nathan GOSIAU*
 
 ![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-04.drawio.svg)<br>
 *[Télécharger le Diagramme de Séquence](images/diagrammes/Diagramme_Sequence_F-04.drawio.svg)*
