@@ -73,13 +73,14 @@ Avoir la liste des participants.
 ### Scénario nominal
 1. L'utilisateur sélectionne un joueur.
 2. Le logiciel vérifie si le joueur existe.
-3. L'utilisateur modifie les infos du joueur.
-4. Le logiciel vérifie si les modifications sont possibles.
+3. L'utilisateur modifie les information lié au joueur ou supprime le joueur.
+4. Le logiciel vérifie si les modifications sont possibles ou si la suppression de joueur est toujours possible.
 5. Le logiciel enregistre les modifications.
 
 ### Scénarios alternatifs
-**2.a Le joueur n'existe pas** : si le joueur n'existe pas, un message d'erreur est affiché.
-**4.a La modification n'est pas possible** : si la license existe déjà, un message d'erreur est affiché et la modification n'est pas faite.
+* **2.a Le joueur n'existe pas** : si le joueur n'existe pas, un message d'erreur est affiché.
+* **4.a La modification n'est pas possible** : si la license existe déjà, un message d'erreur est affiché et la modification n'est pas faite.
+* **4.b La suppression n'est plus disponible** : si le tournoi a commencé et qu'une demande de suppression est demandé, le programme renvoie un message d'erreur et la suppression n'est pas effectué.
 
 ### Traçabilité
 * **Exigences couvertes** : EF-2.1 à EF-2.3 
