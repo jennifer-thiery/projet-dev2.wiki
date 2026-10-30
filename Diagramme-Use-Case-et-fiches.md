@@ -107,8 +107,9 @@ Au moins 6 joueurs doivent être présent dans le tableau de la poule.
 
 ### Scénario nominal
 1. L'utilisateur demande la création des poules.
-2. Le logiciel répartit les joueurs dans des poules selon le règlement.
-3. Le logiciel enregistre les poules et les affiche.
+2. Le logiciel récupere les joueurs du tableau.
+3. Le logiciel répartit les joueurs dans des poules selon leur niveau.
+4. Le logiciel affiches les poules pour l'utilisateur.
 
 ### Scénarios alternatifs
 * **2.a. Nombre insuffisant de joueurs** : s'il n'y a pas assez de joueurs dans un tableau, le tableau sera fusionné avec un tableau voisin.
