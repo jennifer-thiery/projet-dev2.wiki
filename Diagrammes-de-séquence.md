@@ -5,6 +5,10 @@
 ## F-02
 
 ## F-03
+![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)<br>
+*[Télécharger le Diagramme de Séquence](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)
+
+Ce diagramme montre comment le responsable récupère les poules. 
 
 ## F-04 - F-04 Gestion des scores dans chaque poule - Nathan Gosiau
 
@@ -23,3 +27,5 @@ Le responsable dois confirmer avant l'enregistrement, car le resultat est défin
 
 * **Historique de version :**
   * v1 : 28/10/2026 - Version initiale et ajout diagramme de séquence de F-04
+  * v2 : 30/10/2026 - Ajout diagramme de séquence de F-03
+
