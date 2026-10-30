@@ -8,6 +8,16 @@
 ![Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-01.drawio.svg)<br>
 *[Télécharger le Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-01.drawio.svg)*
 
+Ce diagramme montre comment le responsable peut ajouter un nouveau participant dans le logiciel. 
+
+**Déroulement** : <br>
+L'utilisateur, M. Delvaux, encode le numéro de licence du nouveau joueur. Le logiciel vérifie d'abord si la licence comporte bien 8 chiffres, ensuite il regardera si ce numéro existe ou non dans la liste des participants (`licence_exists(licence_number)`). Si elle existe déjà, un message d'erreur s'affiche et l'utilisateur a la possibilité de réintroduire une valeur ou d'annuler l'ajout du nouveau participant. Et si la licence n'existe pas encore dans le système, l'utilisateur pourra ensuite renseigner les autres informations du joueur (nom, prénom, etc.). 
+
+Après chaque saisie d'information par l'utilisateur, une vérification sera faite pour vérifier que l'information contient bien une valeur (non vide). Si la valeur est vide, un message s'affiche et l'utilisateur est invité à réintroduire l'information.
+
+Une fois toutes les informations saisies, un nouveau `Player` sera créé. Avant l'ajout définitif du joueur dans le système, une confirmation sera demandée. Si l'utilisateur ne valide pas, la création du joueur est annulée. Dans le cas contraire, le joueur est ajouté et la liste de tous les participants est affichée.
+
+
 ## F-02
 
 ## F-03 - Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine URGER*
