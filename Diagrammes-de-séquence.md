@@ -18,9 +18,18 @@ Après chaque saisie d'information par l'utilisateur, une vérification sera fai
 Une fois toutes les informations saisies, un nouveau `Player` sera créé. Avant l'ajout définitif du joueur dans le système, une confirmation sera demandée. Si l'utilisateur ne valide pas, la création du joueur est annulée. Dans le cas contraire, le joueur est ajouté et la liste de tous les participants est affichée.
 
 
-## F-02
+## F-02 Gérer la liste des participants - *Charles LECLERCQ*
 ![Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-02.drawio.svg)<br>
 *[Télécharger le Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-02.drawio.svg)*
+
+Ce diagramme montre comment le responsable peut modifier ou suprimmer un joueur.
+
+**Déroulement** : <br>
+L'utilisateur, M. Delvaux, encode le numéro de licence du joueur dont il aimerait soit modifier les informations soit supprimer du tournoi. Le programme ensuite vérifie si le numéro de licence encodé est bien sous le format de 8 chiffres et ensuite vérifie s'il existe bien dans la liste des joueurs. Si le format n'est pas respecté, un message d'erreur est envoyé. De même si le numéro de licence n'est pas présent dans la liste.
+
+Si les 2 conditions précédentes sont respectées, le programme va chercher les informations du joueur ayant la licence demandé. Il va ensuite les affichées de manière à ce que l'utilisateur puissent facilement les modifier. Après avoir fait les modifications voulue, l'utilisateur envoye les données qui sont ensuite vérifier par le programme. Le programme va d'abord regarder si les champs sont vides et s'il ne respecte pas le format demandé, dans le cas suivant il renvoie un message d'erreur avec l'explication. L'utilisateur devra donc introduire les données manquantes. Après, le programme va regarder si le numéro de licence a été modifié et dans le cas suivant, va vérifier si ce numéro de licence n'est pas déjà présent dans la liste des joueurs. Si présent, un message d'erreur est envoyé avec une explication et l'utilisateur est ammené à entrer un autre numéro de licence. Si toutes les conditions sont respectées, le programme va enregistrer les modifications apportées au joueur.
+
+Dans le cas où l'utilisateur aimerait supprimer un joueur, il devrait choisir l'option de suppression dans le menu de modification du joueur. Le programme ensuite vérifie si le tournoi n'est pas en cours, dans le cas suivant il affiche une erreur avec un message d'explication. Si le tournoi n'a pas commencé, alors le programme demande si l'utilisteur est sûr de supprimer le joueur choisi. Si l'utilisateur choisi non (choix par défaut), le programme ne continue pas la suppression. Si l'utilisateur confirme qu'il veut bien supprimer le joueur, alors le programme s'execute à la tâche.
 
 
 ## F-03 - Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine URGER*
