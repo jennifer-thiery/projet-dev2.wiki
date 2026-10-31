@@ -19,6 +19,9 @@ Une fois toutes les informations saisies, un nouveau `Player` sera créé. Avant
 
 
 ## F-02
+![Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-02.drawio.svg)<br>
+*[Télécharger le Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-02.drawio.svg)*
+
 
 ## F-03 - Répartir les joueurs dans les différentes poules selon leurs niveaux - *Antoine URGER*
 ![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)<br>
