@@ -50,6 +50,6 @@ Dans le où un tableau est composé de moins de 6 joueurs, il sera fusionner ave
 
 Ce diagramme montre comment le responsable enregistre le résultat d’un match en suivant le scénario de F-04 ou celui ci n'a pas de gagnant.
 
-Dans ce cas, si le score ne donne pas de gagnant, le responsable va indiqué lui même qui est le gagnant. ceci est represnenter dans la boite alt.
+Dans ce cas, si le score ne donne pas de gagnant, le responsable va indiquer lui même qui est le gagnant. ceci est représenté dans la boite alt.
 
-Le responsable dois confirmer avant l'enregistrement, car le resultat est définitif et non modifiable. Le classement est mis à jour après sauvegarde réussie.
+Le responsable doit confirmer avant l'enregistrement, car le resultat est définitif et non modifiable. Le classement est mis à jour après sauvegarde réussie.
