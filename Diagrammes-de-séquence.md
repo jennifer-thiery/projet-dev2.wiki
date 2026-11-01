@@ -36,7 +36,12 @@ Dans le cas où l'utilisateur aimerait supprimer un joueur, il devrait choisir l
 ![Diagramme de Séquence F-04](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)<br>
 *[Télécharger le Diagramme de Séquence](images/diagrammes/Diagramme_Sequence_F-03.drawio.svg)
 
-Ce diagramme montre comment le responsable récupère les poules. 
+**Déroulement** : <br>
+L'utilisateur, M. Delvaux, demande la création des poules. Le logiciel va récupérer le tournoi en cours et va pour chaque tableau générer les poules puis les afficher pour l'utilisateur. À condition que chaque tableaua ai au moins 6 participants.
+
+Si cette condition est respectée, alors les poules auront été générées.
+
+Dans le où un tableau est composé de moins de 6 joueurs, il sera fusionner avec le tableau voisin.
 
 ## F-04 - F-04 Gestion des scores dans chaque poule - *Nathan GOSIAU*
 
