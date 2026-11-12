@@ -9,6 +9,6 @@
 * create_matches(self) dans pool.py
 
 **_Jennifer Thiery_** : 
-* add_player(self, new_player: Player) dans player.py
-* ...
-* ...
+* add_player(self, new_player) dans player.py
+* get_brackets(self) dans player.py
+* licence_exists(self, licence_number) dans player.py
