@@ -1,7 +1,7 @@
 **_Antoine URGER_** : 
 * create_brackets() dans tournament.py
 * create_pool() dans bracket.py
-* 
+* get_next_match() dans bracket.py
 
 **_Nathan Gosiau_** : 
 * add_player(self, player) dans pool.py
