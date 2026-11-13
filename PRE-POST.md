@@ -21,8 +21,35 @@
 ## Nathan Gosiau
 
 ### [add_player(self, player)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L23)
+
+**Tableau des valeurs d'entrée / sortie :**
+| Valeur de départ | Données d'entrée | Valeur de retour / état final |
+| :--- | :--- | :--- |
+| Poule vide | Un joueur valide | Aucune ; le joueur est ajouté à la fin de `players` |
+| Un joueur déjà présent | Un deuxième joueur valide | Aucune ; le deuxième joueur est ajouté à la fin de `players` |
+| Liste de joueurs existante | Un joueur déjà présent dans la poule | Aucune ; le joueur est ajouté une nouvelle fois, sans contrôle de doublon |
+
 ### [left_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L42)
+
+**Tableau des valeurs d'entrée / sortie :**
+| Matchs de la poule | Valeur de retour |
+| :--- | :--- |
+| Aucun match | `""` |
+| Un match avec le score `[0, 0]` | `"  - Prénom1 Nom1 vs Prénom2 Nom2 \n"` |
+| Plusieurs matchs avec le score `[0, 0]` | Une chaîne contenant chaque match restant, un par ligne |
+| Matchs dont le score est différent de `[0, 0]` | `""` pour ces matchs ; ils ne sont pas affichés |
+| Matchs joués et non joués | Uniquement les matchs dont le score vaut `[0, 0]` |
+
 ### [create_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L62)
+
+**Tableau des valeurs d'entrée / sortie :**
+| Nombre de joueurs dans la poule | Valeur de départ | Valeur de retour / état final |
+| :--- | :--- | :--- |
+| 0 joueur | Aucun match | Aucune ; aucun match n'est créé |
+| 1 joueur | Aucun match | Aucune ; aucun match n'est créé |
+| 2 joueurs | Aucun match | Aucune ; un match `poule_<id>_match_1` est créé |
+| 3 joueurs | Aucun match | Aucune ; trois matchs sont créés : `match_1`, `match_2` et `match_3` |
+| `n` joueurs | Aucun match | Aucune ; `n × (n - 1) / 2` matchs de type `MatchType.POOL` sont ajoutés |
 
 
 ## Jennifer Thiery
