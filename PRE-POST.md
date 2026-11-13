@@ -10,8 +10,8 @@
 ### [def get_next_match(self) -> Match](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L28)
 | current phase | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
-| POOL | les match non jouer les plus important de la poules en cours | Aucune |
-| Tournoi | Le premier match non-jouer du tableau | Aucune |
+| POOL | les match non jouer les plus important de la poules en cours | le match d'une poule |
+| Tournoi | Le premier match non-jouer du tableau | un match du tableau |
 
 ### [def create_pool(self) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L53)
 | valeur de départ | Données du joueur | Valeur de retour |
