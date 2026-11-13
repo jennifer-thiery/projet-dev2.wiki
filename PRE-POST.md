@@ -86,7 +86,7 @@ Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 **Tableau des valeurs d'entrée/sortie :**
 |Données du joueur|Valeur de retour|
 |:---|:---|
-|Tous les champs (non vide)|Aucunce (envoie du joueur dans la fonction add_player)|
+|Tous les champs (non vide)|Aucunce (envoie du joueur après modification dans la fonction add_player)|
 
 ### [def delete_player(self, licence_number : str) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#221)
 
