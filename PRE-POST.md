@@ -40,9 +40,9 @@
 ### [def add_player(self, new_player: Player) -> None:](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L167)
 
 **Tableau des valeurs d'entrée / sortie :**
-| Numéro de licence | Données du joueur | Valeur de retour |
-| :--- | :--- | :--- |
-| `12345678` (Valide, 8 chiffres) | Tous les champs valides et uniques | Aucune |
+Données du joueur | Valeur de retour |
+| :--- | :--- |
+Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 
 ### [def licence_exists(self, licence_number: str) -> bool:](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L152)
 
