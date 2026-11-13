@@ -10,9 +10,10 @@
 
 ## Nathan Gosiau
 
-- add_player(self, player) dans pool.py
-- left_matches(self) dans pool.py
-- create_matches(self) dans pool.py
+### [add_player(self, player)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L23)
+### [left_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L42)
+### [create_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L62)
+
 
 ## Jennifer Thiery
 
