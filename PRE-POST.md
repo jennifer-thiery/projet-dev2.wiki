@@ -78,3 +78,26 @@ Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 | :--- | :--- | :--- |
 | `"12345678"` | Contient un joueur avec ce numéro | `True` |
 | `"14785236"` | Ne contient aucun joueur avec ce numéro | `False` |
+## Charles LECLERCQ
+
+
+### [def edit_player(self, self, p_licence_number: str, licence_number: str, firstname: str, lastname: str, birthdate: date, club: str, federation_ranking: str, email: str, phone_number: str,) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L189)
+
+**Tableau des valeurs d'entrée/sortie :**
+|Données du joueur|Valeur de retour|
+|:---|:---|
+|Tous les champs (non vide)|Aucunce (envoie du joueur dans la fonction add_player)|
+
+### [def delete_player(self, licence_number : str) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#221)
+
+**Tableau des valeurs d'entrée/sortie :**
+|Licence du joueur|Valeur de retour|
+|:---|:---|
+|`"12345678"`|Aucune (Enlève le joueur la liste et du JSON)|
+
+### [def player_pointer(self, licence_number : str) -> Player](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L162)
+
+**Tableau des valeurs d'entrée/sortie :**
+|Licence du joueur|Valeur de retour|
+|:---|:---|
+|`"12345678`"|Retourne l'objet joueur avec la licence `"12345678"`
