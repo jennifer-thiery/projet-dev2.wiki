@@ -162,6 +162,7 @@ L'utilisateur répartit les joueurs inscrits dans un tableau en plusieurs poules
 * **EF-03.1** L'utilisateur peut générer les poules d'un tableau. Le logiciel répartit tous les joueurs inscrits à ce tableau (voir RM-01, RM-06 et RM-08).
     * *Critères d'acceptation* : Il y a 8 joueurs inscrits dans le tableau "Débutants". Le logiciel génèrera 2 poules de 4 joueurs.
 * **EF-03.2** Le logiciel répartit les joueurs dans les poules en serpentin (voir RM-07).
+    * *Critères d'acceptation* : Dans un tableau de 10 joueurs, ces 10 joueurs seront classés du mieux classé (joueur 1) au moins bien classé (joueur 10) et 3 poules seront générées (RM-06). Les joueurs seront répartis comme suit : joueur 1 est ajouté dans la poule 1, joueur 2 dans la poule 2, joueur 3 dans la poule 3, joueur 4 dans la poule 3, joueur 5 dans la poule 2 et ainsi de suite jusqu'au joueur 10.
 * **EF-03.3** Tant que le tournoi n'a pas commencé, l'utilisateur peut régénérer une nouvelle composition des poules (voir RM-09).
     * *Critères d'acceptation* : Le tournoi n'a pas encore commencé et le participant "Pierre Dupont" se retire. L'utilisateur régénère une nouvelle composition où les nouvelles poules ne contiennent plus "Pierre Dupont".
 * **EF-03.4** L'utilisateur peut consulter la composition de chaque poule d'un tableau.
