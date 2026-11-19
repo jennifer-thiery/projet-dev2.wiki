@@ -54,7 +54,7 @@
 
 ## Jennifer Thiery
 
-### [def get_brackets(self) -> list:](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L106)
+### [get_brackets(self) -> list](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L105)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Classement | Option 2 tableaux | Valeur de retour |
@@ -64,22 +64,23 @@
 | D4 (Intermediate) | `False` | `[BracketType.INTERMEDIATE]` |
 | B1 (Expert) | `True` | `[BracketType.EXPERT]` |
 
-### [def add_player(self, new_player: Player) -> None:](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L167)
+### [add_player_to_tournament(self, new_player: Player) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L49)
 
 **Tableau des valeurs d'entrée / sortie :**
 Données du joueur | Valeur de retour |
 | :--- | :--- |
 Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 
-### [def licence_exists(self, licence_number: str) -> bool:](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L152)
+### [licence_exists(self, licence_number: str) -> bool](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L38)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Numéro de licence recherché | Liste des joueurs | Valeur de retour |
 | :--- | :--- | :--- |
 | `"12345678"` | Contient un joueur avec ce numéro | `True` |
 | `"14785236"` | Ne contient aucun joueur avec ce numéro | `False` |
-## Charles LECLERCQ
 
+
+## Charles LECLERCQ
 
 ### [def edit_player(self, self, p_licence_number: str, licence_number: str, firstname: str, lastname: str, birthdate: date, club: str, federation_ranking: str, email: str, phone_number: str,) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L189)
 
