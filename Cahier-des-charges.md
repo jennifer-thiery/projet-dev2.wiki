@@ -275,3 +275,4 @@ M. Delvaux souhaite une version test pour début novembre et aura besoin de la v
 | Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez-vous l'âge ou simplement s'il/elle a moins de 15 ans ?  | M. Delvaux  | RM-02  | Fermé () |
 | Q-02 | Que doit-on faire des données après le tournoi ? | M. Delvaux | D-01, D-02, D-03 | Ouverte |
 | Q-03 | Que faire si la branche JUNIOR à moins de 6 joueur ?| M. Delvaux | | Ouverte |
+| Q-04 | Que faire si une branche n'a pas le bon nombre de qualifié ?| M. Delvaux | | Ouverte |
