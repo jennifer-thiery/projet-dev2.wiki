@@ -2,6 +2,7 @@
 
 ## Informations générales
 * **Auteurs du document :** Nathan Gosiau, Charles Leclercq, Jennifer Thiery, Antoine Urger
+* **Lien vers la conversation avec le client :** [https://oui.ephec.be/channels/b05bca53-75db-46ac-899e-e71b156fd216](https://oui.ephec.be/channels/b05bca53-75db-46ac-899e-e71b156fd216)
 * **Historique de version :**
   * v1 : 05/10/2026 - Version initiale
   * v2 : 28/10/2026 - Ajout de la définition du MVP et fonctionalité optionnel
@@ -272,7 +273,7 @@ M. Delvaux souhaite une version test pour début novembre et aura besoin de la v
 
 | ID | Question | À poser à … | Éléments impactés | Statut |
 | :--- | :--- | :--- | :--- | :--- |
-| Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez-vous l'âge ou simplement s'il/elle a moins de 15 ans ?  | M. Delvaux  | RM-02  | Fermé () |
+| Q-01 | Comment comptez-vous définir si un participant est jeune ou non ? Demandez-vous l'âge ou simplement s'il/elle a moins de 15 ans ?  | M. Delvaux  | RM-02  | Réponse 4/11 : Lors de l'inscription, le participant donne sa date de naissance. L'âge est calculé selon l'année (on fait pas attention au mois/jour). |
 | Q-02 | Que doit-on faire des données après le tournoi ? | M. Delvaux | D-01, D-02, D-03 | Ouverte |
-| Q-03 | Que faire si la branche JUNIOR à moins de 6 joueur ?| M. Delvaux | | Ouverte |
+| Q-03 | Que faire si la branche JUNIOR à moins de 6 joueur ?| M. Delvaux |  | Réponse 26/11 : Si les jeunes sont moins de 6 joueurs, ils joueront seulement le tableau de leur niveau. |
 | Q-04 | Que faire si une branche n'a pas le bon nombre de qualifié ?| M. Delvaux | | Ouverte |
