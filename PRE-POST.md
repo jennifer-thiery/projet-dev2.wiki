@@ -54,7 +54,7 @@
 
 ## Jennifer Thiery
 
-### [get_brackets(self) -> list](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L104)
+### [get_brackets(self) -> list](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/player.py#L104)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Classement | Option 2 tableaux | Valeur de retour |
@@ -64,14 +64,14 @@
 | D4 (Intermediate) | `False` | `[BracketType.INTERMEDIATE]` |
 | B1 (Expert) | `True` | `[BracketType.EXPERT]` |
 
-### [add_player_to_tournament(self, new_player: Player) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L72)
+### [add_player_to_tournament(self, new_player: Player) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L72)
 
 **Tableau des valeurs d'entrée / sortie :**
 Données du joueur | Valeur de retour |
 | :--- | :--- |
 Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 
-### [licence_exists(self, licence_number: str) -> bool](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L53)
+### [licence_exists(self, licence_number: str) -> bool](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L53)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Numéro de licence recherché | Liste des joueurs | Valeur de retour |
