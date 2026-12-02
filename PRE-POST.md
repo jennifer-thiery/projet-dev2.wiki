@@ -82,21 +82,21 @@ Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 
 ## Charles LECLERCQ
 
-### [edit_player(self, self, p_licence_number: str, licence_number: str, firstname: str, lastname: str, birthdate: date, club: str, federation_ranking: str, email: str, phone_number: str,) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L95)
+### [edit_player(self, self, p_licence_number: str, licence_number: str, firstname: str, lastname: str, birthdate: date, club: str, federation_ranking: str, email: str, phone_number: str,) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L95)
 
 **Tableau des valeurs d'entrée/sortie :**
 |Données du joueur|Valeur de retour|
 |:---|:---|
 |Tous les champs (non vide)|Aucunce (envoie du joueur après modification dans la fonction add_player)|
 
-### [delete_player(self, licence_number : str) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L139)
+### [delete_player(self, licence_number : str) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L139)
 
 **Tableau des valeurs d'entrée/sortie :**
 |Licence du joueur|Valeur de retour|
 |:---|:---|
 |`"12345678"`|Aucune (Enlève le joueur la liste et du JSON)|
 
-### [player_pointer(self, licence_number : str) -> Player](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L63)
+### [player_pointer(self, licence_number : str) -> Player](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L63)
 
 **Tableau des valeurs d'entrée/sortie :**
 |Licence du joueur|Valeur de retour|
