@@ -2,7 +2,7 @@
 
 ## Antoine URGER
 
-### [add_players_to_brackets(self) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L156)
+### [add_players_to_brackets(self) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L156)
 | valeur de départ | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
 | Aucun | Les joueurs on été ajouter à leur tableau | Aucune |
@@ -13,7 +13,7 @@
 | POOL | les match non jouer les plus important de la poules en cours | le match d'une poule |
 | Tournoi | Le premier match non-jouer du tableau | un match du tableau |
 
-### [create_pools(self) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L38)
+### [create_pools(self) -> None](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/bracket.py#L38)
 | valeur de départ | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
 | Aucun | Les joueurs sont répartis dans les poules en serpentin | Aucune |
