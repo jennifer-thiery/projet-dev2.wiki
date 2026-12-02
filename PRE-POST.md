@@ -20,7 +20,7 @@
 
 ## Nathan Gosiau
 
-### [add_player(self, player)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L24)
+### [add_player(self, player)](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L24)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Valeur de départ | Données d'entrée | Valeur de retour / état final |
@@ -40,7 +40,7 @@
 | Matchs dont le score est différent de `[0, 0]` | `""` pour ces matchs ; ils ne sont pas affichés |
 | Matchs joués et non joués | Uniquement les matchs dont le score vaut `[0, 0]` |
 
-### [create_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L34)
+### [create_matches(self)](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L34)
 
 **Tableau des valeurs d'entrée / sortie :**
 | Nombre de joueurs dans la poule | Valeur de départ | Valeur de retour / état final |
