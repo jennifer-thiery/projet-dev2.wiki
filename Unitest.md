@@ -5,7 +5,7 @@
 
 ### Class Bracket- Antoine Urger
 
-[TestBracketAntoine](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool_antoine.py)
+[TestBracketAntoine](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_bracket_antoine.py)
 ***
 
 ### Class Player- Jennifer Thiery
