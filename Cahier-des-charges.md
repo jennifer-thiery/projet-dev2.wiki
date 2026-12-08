@@ -74,8 +74,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 
 #### 2.4.5. Résultats
 * **RM-12** Un score ne peut pas être modifié une fois entré.
-* **RM-13** Un résultat n'est officiel que si le participant possède une licence.
-* **RM-14** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
+* **RM-13** Les matchs doivent être envoyés à la fédération avec le numéro de licence de chaque joueur et le score set par set.
 
 ### 2.5. Données
 * **D-01 Participant :** Un participant est défini par son nom, son prénom, son numéro de licence, son club, son classement fédéral, son email et son numéro de téléphone.

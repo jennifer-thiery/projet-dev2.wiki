@@ -36,14 +36,14 @@ L'utilisateur peut ajouter un participant en introduisant ses informations (nom,
 
 ### Scénario nominal
 1. L'utilisateur encode le numéro de licence du participant.
-2. Le logiciel vérifie le numéro de licence n'est pas déjà présent dans la liste.
-3. L'utilisateur encode les autres informations du participant.
-4. Le logiciel vérifie que toutes les informations sont complétés.
+2. Le logiciel vérifie le format (8 chiffres) et si la licence n'est pas déjà présente dans la liste.
+3. L'utilisateur encode les autres informations du participant: nom, prénom, date de naissance (format est vérifié), club, classement (vérifié si dans la lise des classements valides), email, numéro de téléphone et si un deuxième tableau veut être joué.
+4. Le logiciel vérifie que toutes les informations sont complétés et valide.
 5. Le logiciel enregistre les informations et ajoute le nouveau joueur dans la liste des participants.
-6. Le logiciel affiche la liste de tous les participants.
+6. Le logiciel retourne à l'affichage de la liste de tous les participants.
 
 ### Scénarios alternatifs
-* **2.a. Numéro de licence existant** : si le numéro de licence est déjà dans la liste, l'ajout est refusé avec un message d'erreur explicatif.
+* **2.a. Numéro de licence existant** : si le numéro de licence est déjà dans la liste ou le format n'est pas valide, l'ajout ne sera pas possible et un message d'erreur explicatif s'affiche.
 * **4.a. Information manquante** : si une des informations du participant est vide, l'ajout est refusé avec un message d'erreur explicatif.
 
 ### Traçabilité
