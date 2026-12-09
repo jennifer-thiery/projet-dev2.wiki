@@ -6,6 +6,7 @@
 * **Historique de version :**
   * v1 : 05/10/2026 - Version initiale
   * v2 : 28/10/2026 - Ajout de la définition du MVP et fonctionalité optionnel
+* **Utilisation de l'IA :** Aucune
 
 ### Convention d’identification
 
