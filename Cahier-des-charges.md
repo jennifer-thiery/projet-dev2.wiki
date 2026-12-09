@@ -180,7 +180,7 @@ Le logiciel doit permettre d'encoder les scores des matchs et de calculer automa
     * *Critère d'acceptation* : Les scores encodés sont enregistrés et le classement se met à jour automatiquement.
 * **EF-04.2** Le logiciel doit calculer automatiquement le classement en fonction du nombre de victoires.
 * **EF-04.3** En cas d'égalité, le logiciel doit départager les joueurs dans l'ordre : confrontation directe pour deux joueurs, rapport victoire/défaite et tirage au sort si nécessaire.
-    * *Critère d'acceptation* : En cas d'égalité, le logiciel applique correctement les règles de départage.
+    * *Critère d'acceptation* : En cas d'égalité, le classement est départagé en fonction du nombre de sets gagnés sur le nombre de sets joués. Et s'il y a toujours une égalité en fonction du nombre de points gagnés dans chaque set.
 
 **Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match, D-05 Poule
 
@@ -195,7 +195,7 @@ Le logiciel doit sélectionner les deux meilleurs joueurs de chaque poule et les
     * *Critère d'acceptation* : Les deux premiers de chaque poule sont correctement ajoutés dans l'arbre de leur tableau.
 * **EF-05.2** Le logiciel doit générer un arbre de 8, 16 ou 32 places pour chaque tableau, selon le nombre de qualifiés.
 * **EF-05.3** Le logiciel doit séparer les deux qualifiés d'une même poule dans des moitiés opposées. S'il y a des places libres, les meilleurs premiers sont exemptés du premier tour.
-    * *Critère d'acceptation* : L'arbre respecte le placement des joueurs et gère les places manquantes.
+    * *Critère d'acceptation* : Si il y a trop peu de joueurs pour faire un arbre normal, les moins bons participants sont mis dans une partie de l'arbre d'avant pour pouvoir participer à l'arbre normal avec tous les joueurs qualifiés.
 
 **Données impliquées :** D-01 Participant, D-02 Tableau, D-03 Match, D-05 Poule
 
