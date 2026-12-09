@@ -119,7 +119,7 @@ Le logiciel couvre l’organisation de l’Open de la Saint-Nicolas, des inscrip
 | F-09 | Afficher la liste des prochains matchs | Optionnel |
 | F-10 | Importer les participants depuis un Excel existant | Optionnel |
 
-Le MVP se compose de F-01 et F-03 en version allégée. Le client pourra ajouter des participants et afficher les poules.
+Le MVP se compose de F-01 à F-03 en version allégée. Le client pourra afficher la liste des participants, en ajouter et en supprimer. Et avec la liste des participants générer les poules.
 
 ***
 
