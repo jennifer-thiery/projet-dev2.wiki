@@ -113,38 +113,6 @@
 | `n` joueurs | Aucun match | Aucune ; `n × (n - 1) / 2` matchs de type `MatchType.POOL` sont ajoutés |
 
 
-## Méthode `get_brackets()` - Jennifer THIERY
-
-### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L151)
-
-```
-def get_brackets(self) -> list:
-    """Détermine dans quel(s) tableau(x) le joueur est éligible de jouer en fonction de son classement et du nombre de tableaux qu'il souhaite jouer.
-    PRE  :  Le joueur a un classement fédéral valide.
-            Le joueur a défini s'il voulait jouer dans un deuxième tableau.
-    POST :  Renvoie la liste de types de tableaux (1 ou 2 types) dans lesquels le joueur va jouer.
-            Le choix des tableaux est selon le classement du joueur et/ou l'âge (RM-01).
-    """
-```
-
-### Tests unitaires
-* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L63)
-
-| Classement | Age | Un deuxième tableau ? | Valeur de retour |
-| :--- | :--- | :--- | :--- |
-| NC (Jeune) | `15` | `False` | `[BracketType.JUNIOR]` |
-| E4 (Jeune et débutant) | `13` | `True` | `[BracketType.JUNIOR, BracketType.BEGINNER]` |
-| NC (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
-| E4 (Débutant) | `20` | `True` | `[BracketType.BEGINNER, BracketType.INTERMEDIATE]` |
-| E0 (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
-| D6 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
-| D4 (Intermediate) | `20` | `True` | `[BracketType.INTERMEDIATE, BracketType.EXPERT]` |
-| D0 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
-| C6 (Confirmé) | `20` | `False` | `[BracketType.EXPERT]` |
-| B1 (Expert) | `20` | `True` | `[BracketType.EXPERT]` |
-
-
 ## Constructeur `__init__()` de la classe `Player` - Jennifer THIERY
 
 ### PRE/POST
@@ -187,6 +155,43 @@ def __init__(
 | Numéro de téléphone invalide (`0456`) | Format valide: numéro de téléphone au format belge | Lève InvalidPhoneNumberError |
 
 
+## Méthode `get_brackets()` - Jennifer THIERY
+
+### PRE/POST
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L151)
+
+```
+def get_brackets(self) -> list:
+    """Détermine dans quel(s) tableau(x) le joueur est éligible de jouer en fonction de son classement et du nombre de tableaux qu'il souhaite jouer.
+    PRE  :  Le joueur a un classement fédéral valide.
+            Le joueur a défini s'il voulait jouer dans un deuxième tableau.
+    POST :  Renvoie la liste de types de tableaux (1 ou 2 types) dans lesquels le joueur va jouer.
+            Le choix des tableaux est déterminé par le classement et l'âge du joueur (RM-01):
+                - Les jeunes (moins de 15 ans)
+                - Débutants (classement NC à E0)
+                - Intermédiaires (classement D6 à D0)
+                - Confirmés (classement C6 et au-dessus)
+
+    """
+```
+
+### Tests unitaires
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L63)
+
+| Classement | Age | Un deuxième tableau ? | Valeur de retour |
+| :--- | :--- | :--- | :--- |
+| NC (Jeune) | `15` | `False` | `[BracketType.JUNIOR]` |
+| E4 (Jeune et débutant) | `13` | `True` | `[BracketType.JUNIOR, BracketType.BEGINNER]` |
+| NC (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
+| E4 (Débutant) | `20` | `True` | `[BracketType.BEGINNER, BracketType.INTERMEDIATE]` |
+| E0 (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
+| D6 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
+| D4 (Intermediate) | `20` | `True` | `[BracketType.INTERMEDIATE, BracketType.EXPERT]` |
+| D0 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
+| C6 (Confirmé) | `20` | `False` | `[BracketType.EXPERT]` |
+| B1 (Expert) | `20` | `True` | `[BracketType.EXPERT]` |
+
+
 ## Méthode `check_licence_exists()` - Jennifer THIERY
 
 ### PRE/POST
@@ -201,12 +206,12 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 ```
 
 ### Tests unitaires
-* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L100)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L114)
 
 | Numéro de licence recherché | Liste des joueurs | Valeur de retour |
 | :--- | :--- | :--- |
+| `"14785236"` | Ne contient aucun joueur avec ce numéro | None |
 | `"12345678"` | Contient un joueur avec ce numéro | Lève ExistingLicenceError |
-| `"14785236"` | Ne contient aucun joueur avec ce numéro | Aucune |
 
 
 ## Méthode `edit_player()` - Charles LECLERCQ
