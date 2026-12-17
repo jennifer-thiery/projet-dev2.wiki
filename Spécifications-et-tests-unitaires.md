@@ -1,6 +1,6 @@
 # Spécifications et tests unitaires
 
-## Méthode add_players_to_brackets() - Antoine URGER
+## Méthode `add_players_to_brackets()` - Antoine URGER
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L156)
@@ -17,7 +17,7 @@
 | Aucun | Les joueurs on été ajouter à leur tableau | Aucune |
 
 
-## Méthode get_next_match() - Antoine URGER
+## Méthode `get_next_match()` - Antoine URGER
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/bracket.py#L27)
@@ -35,7 +35,7 @@
 | Tournoi | Le premier match non-jouer du tableau | un match du tableau |
 
 
-## Méthode create_pools() - Antoine URGER
+## Méthode `create_pools()` - Antoine URGER
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/bracket.py#L38)
@@ -52,7 +52,7 @@
 | Aucun | Les joueurs sont répartis dans les poules en serpentin | Aucune |
 
 
-## Méthode add_player() - Nathan GOSIAU
+## Méthode `add_player()` - Nathan GOSIAU
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L24)
@@ -71,7 +71,7 @@
 | Liste de joueurs existante | Un joueur déjà présent dans la poule | Aucune ; le joueur est ajouté une nouvelle fois, sans contrôle de doublon |
 
 
-## Méthode left_matches() - Nathan GOSIAU
+## Méthode `left_matches()` - Nathan GOSIAU
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L42)
@@ -92,7 +92,7 @@
 | Matchs joués et non joués | Uniquement les matchs dont le score vaut `[0, 0]` |
 
 
-## Méthode create_matches() - Nathan GOSIAU
+## Méthode `create_matches()` - Nathan GOSIAU
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L34)
@@ -113,62 +113,103 @@
 | `n` joueurs | Aucun match | Aucune ; `n × (n - 1) / 2` matchs de type `MatchType.POOL` sont ajoutés |
 
 
-## Méthode get_brackets() - Jennifer THIERY
+## Méthode `get_brackets()` - Jennifer THIERY
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/player.py#L104)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L151)
 
 ```
-...
+def get_brackets(self) -> list:
+    """Détermine dans quel(s) tableau(x) le joueur est éligible de jouer en fonction de son classement et du nombre de tableaux qu'il souhaite jouer.
+    PRE  :  Le joueur a un classement fédéral valide.
+            Le joueur a défini s'il voulait jouer dans un deuxième tableau.
+    POST :  Renvoie la liste de types de tableaux (1 ou 2 types) dans lesquels le joueur va jouer.
+            Le choix des tableaux est selon le classement du joueur et/ou l'âge (RM-01).
+    """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L63)
 
-| Classement | Option 2 tableaux | Valeur de retour |
+| Classement | Age | Un deuxième tableau ? | Valeur de retour |
+| :--- | :--- | :--- | :--- |
+| NC (Jeune) | `15` | `False` | `[BracketType.JUNIOR]` |
+| E4 (Jeune et débutant) | `13` | `True` | `[BracketType.JUNIOR, BracketType.BEGINNER]` |
+| NC (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
+| E4 (Débutant) | `20` | `True` | `[BracketType.BEGINNER, BracketType.INTERMEDIATE]` |
+| E0 (Débutant) | `20` | `False` | `[BracketType.BEGINNER]` |
+| D6 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
+| D4 (Intermediate) | `20` | `True` | `[BracketType.INTERMEDIATE, BracketType.EXPERT]` |
+| D0 (Intermédiaire) | `20` | `False` | `[BracketType.INTERMEDIATE]` |
+| C6 (Confirmé) | `20` | `False` | `[BracketType.EXPERT]` |
+| B1 (Expert) | `20` | `True` | `[BracketType.EXPERT]` |
+
+
+## Constructeur `__init__()` de la classe `Player` - Jennifer THIERY
+
+### PRE/POST
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/player.py#L44)
+
+```
+def __init__(
+    self,
+    licence_number: str,
+    firstname: str,
+    lastname: str,
+    birthdate: date,
+    club: str,
+    federation_ranking: str,
+    email: str,
+    phone_number: str,
+    second_bracket: bool,
+):
+    """Créer un nouveau joueur.
+    PRE  :  Tous les éléments sont remplis.
+    POST :  Un nouveau joueur est créé.
+            Lève InvalidLicenceFormatError si la licence (licence_number) n'est pas composé  de 8 chiffres.
+            Lève InvalidBirthdateError si la date de naissance n'est pas dans le bon format (JJ/MM/AAAA).
+            Lève InvalidRankingError si le classement fédéral (federation_ranking) n'est pas une valeur valide (RM-01).
+            Lève InvalidEmailError si le mail est invalide.
+            Lève InvalidPhoneNumberError si le numéro de téléphone est invalide.
+    """
+```
+
+### Tests unitaires
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L73)
+
+| Données du joueur | Problème | Valeur de retour |
 | :--- | :--- | :--- |
-| NC (Débutant) | `False` | `[BracketType.BEGINNER]` |
-| E4 (Débutant) | `True` | `[BracketType.BEGINNER, BracketType.INTERMEDIATE]` |
-| D4 (Intermediate) | `False` | `[BracketType.INTERMEDIATE]` |
-| B1 (Expert) | `True` | `[BracketType.EXPERT]` |
+| Tous les champs (non vide et valide) | - | Aucune (créer un nouveau joueur) |
+| Licence invalide (`12345`) | Format invalide (8 chiffres attendus) | Lève InvalidLicenceFormatError |
+| Date de naissance invalide (`32/06/2000` ou `17-05-2005`) | Date inexistante ou date au mauvais format (format JJ/MM/AAAA attendus) | Lève InvalidBirthdateError |
+| Classement fédéral invalide (`Z0`) | Classement pas présent dans la liste des classements valides | Lève InvalidRankingError |
+| Email invalide (`test.com` ou `test@example` ou `test`) | Format valide: `@` et `.` présents | Lève InvalidEmailError |
+| Numéro de téléphone invalide (`0456`) | Format valide: numéro de téléphone au format belge | Lève InvalidPhoneNumberError |
 
 
-## Méthode add_player_to_tournament() - Jennifer THIERY
+## Méthode `check_licence_exists()` - Jennifer THIERY
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L72)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L33)
 
 ```
-...
+def check_licence_exists(self, licence_number: str, ignore: str | None = None) -> bool:
+    """Vérifie si la licence est déjà présente dans la liste des participants.
+    PRE  :  La licence introduite doit être composé de 8 chiffres.
+    POST :  Lève ExistingLicenceError si la licence est déjà présente, sauf si on choisie de l'ignorer (pour l'édition du joueur).
+    """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
-
-Données du joueur | Valeur de retour |
-| :--- | :--- |
-Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
-
-
-## Méthode licence_exists() - Jennifer THIERY
-
-### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L53)
-
-```
-...
-```
-
-### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_player.py#L100)
 
 | Numéro de licence recherché | Liste des joueurs | Valeur de retour |
 | :--- | :--- | :--- |
-| `"12345678"` | Contient un joueur avec ce numéro | `True` |
-| `"14785236"` | Ne contient aucun joueur avec ce numéro | `False` |
+| `"12345678"` | Contient un joueur avec ce numéro | Lève ExistingLicenceError |
+| `"14785236"` | Ne contient aucun joueur avec ce numéro | Aucune |
 
 
-## Méthode edit_player() - Charles LECLERCQ
+## Méthode `edit_player()` - Charles LECLERCQ
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L95)
@@ -185,7 +226,7 @@ Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 | Tous les champs (non vide) | Aucune (envoie du joueur après modification dans la fonction add_player) |
 
 
-## Méthode delete_player() - Charles LECLERCQ
+## Méthode `delete_player()` - Charles LECLERCQ
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L139)
@@ -202,7 +243,7 @@ Tous les champs (non vide) | Aucune (ajoute un joueur dans la liste) |
 | `"12345678"` | Aucune (Enlève le joueur la liste et du JSON) |
 
 
-## Méthode player_pointer() - Charles LECLERCQ
+## Méthode `player_pointer()` - Charles LECLERCQ
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L63)
