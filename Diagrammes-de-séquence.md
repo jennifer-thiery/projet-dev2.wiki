@@ -3,19 +3,20 @@
 * **Historique de version :**
   * v1 : 28/10/2026 - Version initiale et ajout diagramme de séquence de F-04
   * v2 : 30/10/2026 - Ajout diagrammes de séquence de F-01 et F-03
+* **Usage de l'IA :** Aucune.
 
 ## F-01 Ajouter des participants manuellement dans le logiciel - *Jennifer THIERY*
 ![Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-01.drawio.svg)<br>
 *[Télécharger le Diagramme de séquence F-01](images/diagrammes/diagramme-sequence-f-01.drawio.svg)*
 
-Ce diagramme montre comment le responsable peut ajouter un nouveau participant dans le logiciel. 
+Ce diagramme montre comment le responsable peut ajouter un nouveau participant dans le logiciel.
 
 **Déroulement** : <br>
-L'utilisateur, M. Delvaux, encode le numéro de licence du nouveau joueur. Le logiciel vérifie d'abord si la licence comporte bien 8 chiffres, ensuite il regardera si ce numéro existe ou non dans la liste des participants. Si elle existe déjà, un message d'erreur s'affiche et l'utilisateur a la possibilité de réintroduire une valeur ou d'annuler l'ajout du nouveau participant. Et si la licence n'existe pas encore dans le système, l'utilisateur pourra ensuite renseigner les autres informations du joueur (nom, prénom, etc.). 
+L'utilisateur, M. Delvaux, encode le numéro de licence du nouveau joueur. Le logiciel vérifie d'abord si la licence comporte bien 8 chiffres, ensuite il regarde si ce numéro existe déjà dans la liste des participants. S'il existe déjà, un message d'erreur s'affiche et l'utilisateur doit réintroduire la licence du nouveau participant. Si la licence n'existe pas encore dans le logiciel, l'utilisateur continue de renseigner les autres informations du joueur (nom, prénom, etc.).
 
-Après chaque saisie d'information par l'utilisateur, une vérification sera faite pour vérifier que l'information contient bien une valeur (non vide). Si la valeur est vide, un message s'affiche et l'utilisateur est invité à réintroduire l'information.
+Après chaque saisie d'information par l'utilisateur, une vérification est faite pour vérifier que l'information contient bien une valeur et qu'elle est valide. Si la valeur est invalide (la règle dépend de l'information), un message d'erreur s'affiche et l'utilisateur est invité à réintroduire l'information.
 
-Une fois toutes les informations saisies, un nouveau `Player` sera créé. Avant l'ajout définitif du joueur dans le système, une confirmation sera demandée. Si l'utilisateur ne valide pas, la création du joueur est annulée. Dans le cas contraire, le joueur est ajouté et la liste de tous les participants est affichée.
+Une fois toutes les informations saisies et valides, le bouton Enregistrer s'active et l'utilisateur peut cliquer dessus pour créer un nouveau `Player`. Ce `Player` est ajouté à la liste des participants, la page du formulaire est quittée et la liste des participants mise à jour est affichée.
 
 
 ## F-02 Gérer la liste des participants - *Charles LECLERCQ*
