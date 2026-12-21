@@ -25,7 +25,7 @@
   * [x] Supprimer participant
 * [x] Ajouter éléments poules
   * [x] Bouton générer tableaux et poules
-  - ~~[ ] (Souhaitable) Liste des poules par tableau~~
+  * [ ] ~~(Souhaitable) Liste des poules par tableau~~
 * [ ] Ajouter éléments tournoi
   * [ ] **Démarrer le tournoi**
   * [x] Enregistrer le tournoi → génère fichier avec scores matchs (voir format avec "client")
@@ -33,7 +33,7 @@
 * [x] Ajouter tabs pour générer choses aléatoires pour la demo (joueurs, scores poules et scores arbre final)
 
 ### Tableaux
-- ~~[ ] Afficher liste des poules du tableau~~
+- [x] Afficher liste des poules du tableau
 * [x] Afficher les détails du la poule quand on clique dessus
   * [x] Liste des joueurs avec classement, nbr matchs déjà joués, nbr victoires, nbr défaites et nbr points
   * [x] Liste des matchs avec scores
