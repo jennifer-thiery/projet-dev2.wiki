@@ -1,12 +1,12 @@
 # Spécifications et tests unitaires
 
-## Méthode `add_players_to_brackets()` - Antoine URGER
+## Méthode `put_players_in_brackets()` - Antoine URGER
 
 ### PRE/POST
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L131)
 
 ```
-def add_players_to_brackets(self) -> None:
+def put_players_in_brackets(self) -> None:
         """Ajoute chaque joueur dans les tableaux où il est inscrit. Ensuite, il vérifie si il y a suffisament de joueurs dans chaque tableaux. Enfin, les poules de chaque tableau sont créée.
         PRE  : Aucune.
         POST : Les participants on été ajouter à leur bracket. Ensuite chaque tableau crée ses poules si il y a suffisament de joueurs.
@@ -18,10 +18,19 @@ def add_players_to_brackets(self) -> None:
 ```
 
 ### Tests unitaires
-pas de test
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_tournament.py#L124)
+
 | valeur de départ | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
-| Aucun | Les joueurs on été ajouter à leur tableau | Aucune |
+| 10 joueurs (dont 4 sans second_bracket) | Players in Junior | 10 |
+| 10 joueurs (dont 4 sans second_bracket) | Pools in Junior | 3 |
+| 10 joueurs (dont 4 sans second_bracket) | Players in Beginner | 6 |
+| 10 joueurs (dont 4 sans second_bracket) | Pools in Beginner | 2 |
+| 6 joueurs | Players in Junior | 6 |
+| 6 joueurs | Pools in Junior | 2 |
+| 6 joueurs | Players in Beginner | 6 |
+| pas de joueurs | Players in Junior | 0 |
+| pas assez de joueurs | Players in Junior | 5 |
 
 
 ## Méthode `is_player_in()` - Antoine URGER
@@ -57,11 +66,17 @@ def is_player_in(self, licence_number) -> int:
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L38)
 
 ```
-...
+    def create_pools(self) -> None:
+        """Crée la poule en serpentin.
+
+        PRE : aucune.
+        POST : Crée le nombre adéquat de poule de 4 et 3 joueurs. Ajoute ensuite les joueurs en fonction de leur niveau en serpentin.
+        
+        """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_bracket.py#L109)
 
 | valeur de départ | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
@@ -79,6 +94,7 @@ def is_player_in(self, licence_number) -> int:
 
 ### Tests unitaires
 * [Fichier test](...)
+
 
 | Valeur de départ | Données d'entrée | Valeur de retour / état final |
 | :--- | :--- | :--- |
