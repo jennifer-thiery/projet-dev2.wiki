@@ -3,42 +3,58 @@
 ## Méthode `add_players_to_brackets()` - Antoine URGER
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L156)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/tournament.py#L131)
 
 ```
-...
+def add_players_to_brackets(self) -> None:
+        """Ajoute chaque joueur dans les tableaux où il est inscrit. Ensuite, il vérifie si il y a suffisament de joueurs dans chaque tableaux. Enfin, les poules de chaque tableau sont créée.
+        PRE  : Aucune.
+        POST : Les participants on été ajouter à leur bracket. Ensuite chaque tableau crée ses poules si il y a suffisament de joueurs.
+
+        | valeur de départ | Données du joueur | Valeur de retour |
+        | :--- | :--- | :--- |
+        | Aucun | Les joueurs on été ajouter à leur tableau | Aucune |
+        """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
-
+pas de test
 | valeur de départ | Données du joueur | Valeur de retour |
 | :--- | :--- | :--- |
 | Aucun | Les joueurs on été ajouter à leur tableau | Aucune |
 
 
-## Méthode `get_next_match()` - Antoine URGER
+## Méthode `is_player_in()` - Antoine URGER
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/bracket.py#L27)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L37)
 
 ```
-...
+def is_player_in(self, licence_number) -> int:
+        """
+        Pre : on reçoit licence_number (8 chiffres)
+        Post : - renvoi l'index du player dont la licence est licence_number.
+               - renvoi -1 si licence_number n'est pas présent.
+        | licence_number | liste des joueurs | Valeur de retour |
+        | :--- | :--- | :--- |
+        | 78945123 | [Player(45879856),Player(87564521),Player(98562345)] | -1 |
+        | 98562345 | [Player(45879856),Player(87564521),Player(98562345)] | 2 |
+        """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_bracket.py#L66)
 
-| current phase | Données du joueur | Valeur de retour |
+| licence_number | liste des joueurs | Valeur de retour |
 | :--- | :--- | :--- |
-| POOL | les match non jouer les plus important de la poules en cours | le match d'une poule |
-| Tournoi | Le premier match non-jouer du tableau | un match du tableau |
+| 78945123 | [Player(45879856),Player(87564521),Player(98562345)] | -1 |
+| 98562345 | [Player(45879856),Player(87564521),Player(98562345)] | 2 |
 
 
 ## Méthode `create_pools()` - Antoine URGER
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/bracket.py#L38)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/bracket.py#L38)
 
 ```
 ...
