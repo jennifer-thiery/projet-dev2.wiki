@@ -5,6 +5,7 @@
 
 * **Historique de version :**
   * v1 : 28/10/2026 - Version initiale
+  * v2 : 24/12/2026 - Version Noël
 
 
 # Fiches Use Case
@@ -91,25 +92,26 @@ Avoir la liste des participants.
 
 **Historique de version :**
 * v1 : 28/10/2026 - Version initiale F-03
+* v2 : 24/12/2026 - Version Noël F-03
 
 ### Résumé
-Le logiciel crée des poules de 3 ou 4 joueurs.
+Le logiciel crée des poules de 3 ou 4 joueurs pour chaque tableaux du tournoi.
 
 ### Acteurs
 * **Acteur principal** : M. Delvaux
 * **Acteurs secondaire** : Aucun
 
 ### Préconditions
-Au moins 6 joueurs doivent être présent dans le tableau de la poule.
+ Aucune.
 
 ### Postconditions
 * **En cas de succès** : Des poules sont créées.
-* **En cas d'échec** : Aucune poule n'est créée et un message d'erreur s'affiche.
+* **En cas d'échec** : Aucune poule n'est créée.
 
 ### Scénario nominal
 1. L'utilisateur demande la création des poules.
 2. Le logiciel récupere les joueurs d'un tableau.
-3. Le logiciel répartit les joueurs dans des poules selon leur niveau.
+3. Le logiciel répartit les joueurs dans des poules selon leur niveau en serpentin. (RM-07)
 4. Le logiciel affiches les poules pour l'utilisateur.
 
 ### Scénarios alternatifs
