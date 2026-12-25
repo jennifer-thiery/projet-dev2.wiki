@@ -86,63 +86,92 @@ def is_player_in(self, licence_number) -> int:
 ## Méthode `add_player()` - Nathan GOSIAU
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L24)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L24)
 
 ```
-...
+def add_player(self, player: Player) -> None:
+        """Ajoute un joueur à la poule.
+        
+        PRE : player est une instance de joueur valide (possédant au moins
+              les attributs firstname et lastname).
+        POST : ajoute player à la fin de la liste des joueurs de la poule
+               (self.__players). Ne renvoie rien.
+        """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool.py)
 
 
 | Valeur de départ | Données d'entrée | Valeur de retour / état final |
 | :--- | :--- | :--- |
-| Poule vide | Un joueur valide | Aucune ; le joueur est ajouté à la fin de `players` |
-| Un joueur déjà présent | Un deuxième joueur valide | Aucune ; le deuxième joueur est ajouté à la fin de `players` |
+| Poule vide | Un joueur valide | Aucune ; le joueur est ajouté à la fin de players |
+| Un joueur déjà présent | Un deuxième joueur valide | Aucune ; le deuxième joueur est ajouté à la fin de players |
 | Liste de joueurs existante | Un joueur déjà présent dans la poule | Aucune ; le joueur est ajouté une nouvelle fois, sans contrôle de doublon |
-
-
-## Méthode `left_matches()` - Nathan GOSIAU
-
-### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L42)
-
-```
-...
-```
-
-### Tests unitaires
-* [Fichier test](...)
-
-| Matchs de la poule | Valeur de retour |
-| :--- | :--- |
-| Aucun match | `""` |
-| Un match avec le score `[0, 0]` | `"  - Prénom1 Nom1 vs Prénom2 Nom2 \n"` |
-| Plusieurs matchs avec le score `[0, 0]` | Une chaîne contenant chaque match restant, un par ligne |
-| Matchs dont le score est différent de `[0, 0]` | `""` pour ces matchs ; ils ne sont pas affichés |
-| Matchs joués et non joués | Uniquement les matchs dont le score vaut `[0, 0]` |
 
 
 ## Méthode `create_matches()` - Nathan GOSIAU
 
 ### PRE/POST
-* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/pool.py#L34)
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L34)
 
 ```
-...
+def create_matches(self) -> None:
+        """Génère les matchs de la poule.
+
+        PRE :
+            - self.__matches est vide.
+        POST :
+            - 3 joueurs : ajoute 3 Match (MatchType.POOL, id "poule_id_match_1" à "match_3") pour chaque paire unique.
+            - 4 joueurs : ajoute 6 Match (MatchType.POOL, id "poule_id_match_1" à "match_6") pour chaque paire unique.
+            - Autre nombre de joueurs : aucun match ajouté.
+            - Ne renvoie rien.
+        """
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool.py)
 
 | Nombre de joueurs dans la poule | Valeur de départ | Valeur de retour / état final |
 | :--- | :--- | :--- |
-| 0 joueur | Aucun match | Aucune ; aucun match n'est créé |
-| 1 joueur | Aucun match | Aucune ; aucun match n'est créé |
-| 2 joueurs | Aucun match | Aucune ; un match `poule_<id>_match_1` est créé |
-| 3 joueurs | Aucun match | Aucune ; trois matchs sont créés : `match_1`, `match_2` et `match_3` |
-| `n` joueurs | Aucun match | Aucune ; `n × (n - 1) / 2` matchs de type `MatchType.POOL` sont ajoutés |
+| 0 joueur | Aucun match | None ; aucun match n'est créé (matches == [ ]) |
+| 1 joueur | Aucun match | None ; aucun match n'est créé (matches == [ ]) |
+| 2 joueurs | Aucun match | None ; aucun match n'est créé (matches == [ ]) |
+| 3 joueurs | Aucun match | None ; 3 matchs de type MatchType.POOL sont créés (poule_id_match_1 à match_3) |
+| 4 joueurs | Aucun match | None ; 6 matchs de type MatchType.POOL sont créés (poule_id_match_1 à match_6) |
+| 5 joueurs ou plus | Aucun match | None ; aucun match n'est créé (matches == [ ]) |
+
+
+## Méthode `ranking()` - Nathan GOSIAU
+
+### PRE/POST
+* [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/main/domain/pool.py#L75)
+
+```
+def ranking(self) -> list[tuple]:
+        """Calcule le classement des joueurs de la poule.
+
+        PRE :
+            - Les joueurs des matchs de self.__matches appartiennent à self.__players.
+            - Chaque match terminé a un winner dans match.players et un attribut scores de 2 nombres.
+        POST :
+            - Renvoie une liste de tuples (player, played, wins, losses, points) pour chaque joueur de self.__players.
+            - Liste triée par points décroissants (ordre d'inscription conservé si égalité).
+            - Les matchs dont winner vaut None sont ignorés.
+            - Ne modifie pas l'état de la poule.
+        """
+```
+
+### Tests unitaires
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool.py)
+
+| État de la poule (joueurs et matchs) | Valeur de retour |
+| :--- | :--- |
+| Poule vide (0 joueur, 0 match) | [ ] |
+| Joueurs inscrits, aucun match joué (ou tous les matchs ont winner is None) | (player, 0, 0, 0, 0) pour chaque joueur, dans l'ordre d'inscription |
+| Matchs partiellement joués (certains terminés, d'autres avec winner is None) | Seuls les matchs terminés sont comptabilisés ; liste triée par points décroissants |
+| Tous les matchs joués avec des totaux de points distincts | Liste des (player, played, wins, losses, points) triée par points décroissants |
+| Plusieurs joueurs avec le même nombre de points | Joueurs à égalité conservés dans leur ordre d'inscription dans players |
 
 
 ## Constructeur `__init__()` de la classe `Player` - Jennifer THIERY
