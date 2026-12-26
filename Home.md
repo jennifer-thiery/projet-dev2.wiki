@@ -22,4 +22,4 @@
 ### Bilans
 * [Collaboration en équipe](Collaboration-en-équipe)
 * [Analyses réflexives individuelles](Analyses-réflexives-individuelles)
-* [Analyse de l'usage de l'IA](Analyse-usage-IA)
+* [Analyse de l'usage de l'IA](Usage-IA)
