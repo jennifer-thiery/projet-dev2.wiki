@@ -72,7 +72,7 @@ def is_player_in(self, licence_number) -> int:
         PRE : aucune.
         POST : Crée le nombre adéquat de poule de 4 et 3 joueurs. Ajoute ensuite les joueurs en fonction de leur niveau en serpentin.
         
-        """
+        """...
 ```
 
 ### Tests unitaires
@@ -130,7 +130,7 @@ def create_matches(self) -> None:
 ```
 
 ### Tests unitaires
-* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool.py)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_pool.py)...
 
 | Nombre de joueurs dans la poule | Valeur de départ | Valeur de retour / état final |
 | :--- | :--- | :--- |
@@ -281,7 +281,10 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L95)
 
 ```
-...
+"""Modifie le joueur spécifié.
+        PRE : tout les paramètres non vide et qui suivent les formats spécifique à chaque élément.
+        POST : Met à jour l'objet player spécifié. Ne renvoie rien.
+        """
 ```
 
 ### Tests unitaires
@@ -289,8 +292,8 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 
 | Données du joueur | Valeur de retour |
 | :--- | :--- |
-| Tous les champs (non vide) | Aucune (envoie du joueur après modification dans la fonction add_player) |
-
+| Tous les champs (non vide et respectant les différents formats) | Aucune (Joueur spécifié est modifié dans le tournoi) |
+| Licence non présente dans l'objet | Aucune (Rien n'est modifié étant donné que le joueur n'est pas trouvé) |
 
 ## Méthode `delete_player()` - Charles LECLERCQ
 
@@ -298,7 +301,10 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L139)
 
 ```
-...
+"""Supprime un joueur de la list all_player.
+        PRE  : licence_number est une licence existante dans all_player.
+        POST : Le joueur est supprimé de all_player. Ne renvoie rien.
+        """
 ```
 
 ### Tests unitaires
@@ -306,7 +312,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 
 | Licence du joueur | Valeur de retour |
 | :--- | :--- |
-| `"12345678"` | Aucune (Enlève le joueur la liste et du JSON) |
+| `"12345678"` | Aucune (Enlève le joueur la liste) |
 
 
 ## Méthode `player_pointer()` - Charles LECLERCQ
@@ -315,7 +321,10 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L63)
 
 ```
-...
+"""Renvoie le joueur spécifié
+        PRE : licence_number suit le format de numéro de licence.
+        POST : Retourne le joueur spécifié ou None si aucun joueur ne correspond
+        """
 ```
 
 ### Tests unitaires
@@ -323,4 +332,5 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 
 | Licence du joueur | Valeur de retour |
 | :--- | :--- |
-| `"12345678`" | Retourne l'objet joueur avec la licence `"12345678"` |
+| `"12345678"` | Retourne l'objet joueur avec la licence `"12345678"` |
+| `"12345692"` (licence n'existant pas dans l'objet) | Retourne `None` |
