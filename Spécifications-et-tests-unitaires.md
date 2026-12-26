@@ -281,6 +281,19 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L95)
 
 ```
+def edit_player(
+        self,
+        p_licence_number: str,
+        licence_number: str,
+        firstname: str,
+        lastname: str,
+        birthdate: date,
+        club: str,
+        federation_ranking: str,
+        email: str,
+        phone_number: str,
+        second_bracket: bool,
+    ) -> None:
 """Modifie le joueur spécifié.
         PRE : tout les paramètres non vide et qui suivent les formats spécifique à chaque élément.
         POST : Met à jour l'objet player spécifié. Ne renvoie rien.
@@ -288,7 +301,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_tournament.py#L135)
 
 | Données du joueur | Valeur de retour |
 | :--- | :--- |
@@ -301,6 +314,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L139)
 
 ```
+def delete_player_from_tournament(self, licence_number: str) -> None:
 """Supprime un joueur de la list all_player.
         PRE  : licence_number est une licence existante dans all_player.
         POST : Le joueur est supprimé de all_player. Ne renvoie rien.
@@ -308,7 +322,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_tournament.py#L129)
 
 | Licence du joueur | Valeur de retour |
 | :--- | :--- |
@@ -321,6 +335,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 * [Lien vers la méthode](https://github.com/jennifer-thiery/projet-dev2/blob/backup_mvp_21-11-2026/domain/tournament.py#L63)
 
 ```
+def player_pointer(self, licence_number: str) -> Player | None:
 """Renvoie le joueur spécifié
         PRE : licence_number suit le format de numéro de licence.
         POST : Retourne le joueur spécifié ou None si aucun joueur ne correspond
@@ -328,7 +343,7 @@ def check_licence_exists(self, licence_number: str, ignore: str | None = None) -
 ```
 
 ### Tests unitaires
-* [Fichier test](...)
+* [Fichier test](https://github.com/jennifer-thiery/projet-dev2/blob/main/tests/test_tournament.py#L124)
 
 | Licence du joueur | Valeur de retour |
 | :--- | :--- |
